@@ -7,13 +7,14 @@
   "zipSha256": "59871b3c5af8c1ff0b915830918d9e4f16a6cb2709572e76ac9f7f04ff003ed5",
   "fileId": 722,
   "zipBytes": 1284671,
-  "geometrySha256": "65b2d21cac1d77d5ed7ba046d71b518c2f3cd68358056617457507fa0982f1ab",
-  "publishedAt": "2026-12-06T02:55:51.159896+00:00",
-  "qualifiedDirectionCount": 107,
+  "geometrySha256": "8c045eea3bfdce950fbea56f5b6e89eab3f3b16dce78c1452883ca0b44abcfe7",
+  "publishedAt": "2026-12-06T05:33:57.742Z",
+  "qualifiedDirectionCount": 108,
   "retainedDirectionCount": 0,
-  "publishedDirectionCount": 107,
-  "routeCount": 87,
+  "publishedDirectionCount": 108,
+  "routeCount": 88,
   "qualifiedRoutePairs": [
+    "101:0",
     "102:0",
     "102:1",
     "103:0",
@@ -123,6 +124,7 @@
     "N6:0"
   ],
   "publishedRoutePairs": [
+    "101:0",
     "102:0",
     "102:1",
     "103:0",
@@ -232,6 +234,18 @@
     "N6:0"
   ],
   "qualifiedVariants": [
+    {
+      "routePair": "101:0",
+      "stopCount": 28,
+      "stopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596",
+      "sequenceSource": "fresh_collector_catalogue",
+      "coordinateCount": 1225,
+      "stopSequenceReview": {
+        "lineSha256": "a87cf4bdc108e844b872cdecd91a1f509c377b0fd46cd5f50594206158c9f501",
+        "officialStopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596",
+        "liveStopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596"
+      }
+    },
     {
       "routePair": "102:0",
       "stopCount": 24,
@@ -1017,15 +1031,6 @@
   "liveCatalogueGeneratedAt": "2026-12-06T02:55:34.152Z",
   "rejectedVariants": [
     {
-      "variant": "101:0",
-      "reason": "live_station_sequence_mismatch",
-      "geometryStopCount": 28,
-      "liveStopCount": 28,
-      "mismatchIndex": 3,
-      "geometryStopCode": "TEMP_17",
-      "liveStopCode": "L17"
-    },
-    {
       "variant": "26A:1",
       "reason": "live_station_sequence_mismatch",
       "geometryStopCount": 38,
@@ -1069,5 +1074,16 @@
     "serviceStopEvidence": "data/route_geometry_overlays/dsat_service_stops_20261115.json"
   },
   "stationOrderSource": "VPS collector DSAT routeInfo; geometry does not override live station order",
-  "directionPolicy": "Official directions only; no reversed compatibility directions"
+  "directionPolicy": "Official directions only; no reversed compatibility directions",
+  "routeHotfix": {
+    "routePair": "101:0",
+    "reason": "verified_same_stop_alias",
+    "stopAliases": {
+      "TEMP_17": "L17",
+      "TEMP_17_1": "L17"
+    },
+    "sourceGeometryCommit": "455d74ceaa7d4122d99413cc2613d80bed702d28",
+    "officialNetworkSegmentsChecked": 225,
+    "maxLineDistanceMeters": 1
+  }
 }

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "parkgo_official_geometry_manifest_v1",
   "datasetId": "e7b2e84d-3333-42f0-b676-64ce95306f0d",
-  "geometryProducerVersion": "official_zip_service_stop_overlay_live_sequence_v3",
-  "qualificationVersion": "official_zip_service_stop_overlay_live_sequence_v3",
+  "geometryProducerVersion": "official_zip_service_stop_overlay_live_sequence_v4",
+  "qualificationVersion": "official_zip_service_stop_overlay_live_sequence_v4",
   "sourceUrl": "https://data.gov.mo/Detail?id=e7b2e84d-3333-42f0-b676-64ce95306f0d",
   "zipSha256": "59871b3c5af8c1ff0b915830918d9e4f16a6cb2709572e76ac9f7f04ff003ed5",
   "fileId": 722,
   "zipBytes": 1284671,
-  "geometrySha256": "8c045eea3bfdce950fbea56f5b6e89eab3f3b16dce78c1452883ca0b44abcfe7",
-  "publishedAt": "2026-12-06T05:33:57.742Z",
-  "qualifiedDirectionCount": 108,
-  "retainedDirectionCount": 0,
+  "geometrySha256": "c80284cfc1b8990e96bab713d725d90978a44cd3a1170f18ea70593946f4e617",
+  "publishedAt": "2026-12-07T02:58:54.680404+00:00",
+  "qualifiedDirectionCount": 106,
+  "retainedDirectionCount": 2,
   "publishedDirectionCount": 108,
   "routeCount": 88,
   "qualifiedRoutePairs": [
@@ -29,7 +29,6 @@
     "17:0",
     "17S:0",
     "17S:1",
-    "17T:0",
     "18:0",
     "18:1",
     "18A:0",
@@ -62,7 +61,6 @@
     "30:0",
     "30X:0",
     "32:0",
-    "32T:0",
     "33:0",
     "34:0",
     "34:1",
@@ -239,11 +237,15 @@
       "stopCount": 28,
       "stopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596",
       "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 1225,
+      "coordinateCount": 1227,
       "stopSequenceReview": {
-        "lineSha256": "a87cf4bdc108e844b872cdecd91a1f509c377b0fd46cd5f50594206158c9f501",
-        "officialStopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596",
-        "liveStopSequenceSha256": "21addc3453172a1627c43ce4472121a4c63ebb138e31c466b5b4c2d5e0848596"
+        "lineSha256": "fd6fc893c32cb4acc7b0cfe3f749ea46c61092e50848a9093b74665cf5cbbf6f",
+        "additionalLineSha256": [
+          "fd6fc893c32cb4acc7b0cfe3f749ea46c61092e50848a9093b74665cf5cbbf6f"
+        ],
+        "additionalLineSourceZipSha256": "59871b3c5af8c1ff0b915830918d9e4f16a6cb2709572e76ac9f7f04ff003ed5",
+        "officialStopSequenceSha256": "040a42c7e9071c832b9ef6b6bac8f9bbed67a9955cfffab141d71880be35e444",
+        "liveStopSequenceSha256": "be3062dafd681fb9565596fdf1a58915c99076274444876fe037a18510775447"
       }
     },
     {
@@ -348,13 +350,6 @@
       "stopSequenceSha256": "858eeac0e70ec8b4afc010521d716fb1cdf02c1e9e9fa0e9f3a4b5967f1f5e7a",
       "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 489
-    },
-    {
-      "routePair": "17T:0",
-      "stopCount": 4,
-      "stopSequenceSha256": "bd64757a01e1c1543ec401294008733b6527774aa436ac17c072e78988a89696",
-      "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 521
     },
     {
       "routePair": "18:0",
@@ -586,13 +581,6 @@
       "coordinateCount": 1228
     },
     {
-      "routePair": "32T:0",
-      "stopCount": 7,
-      "stopSequenceSha256": "2de80ecc56a79d7e7337cff9988ffc2607ed8b55604eebdc9306c8e73452e2ea",
-      "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 430
-    },
-    {
       "routePair": "33:0",
       "stopCount": 38,
       "stopSequenceSha256": "c70c5d2e231795fcb73b83cc23bbc0620489b455c30757716ea1acd44cad575b",
@@ -813,7 +801,7 @@
       "routePair": "701XS:0",
       "stopCount": 3,
       "stopSequenceSha256": "899df45fc4a0af84e6d3c4d66bc469c8815dde72a7e876d88a5e9efb940f1651",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 351
     },
     {
@@ -827,14 +815,14 @@
       "routePair": "71S:0",
       "stopCount": 14,
       "stopSequenceSha256": "fe9f8d4ce6031ff0efd2108d4a421e320142cdc65abdb73f2fbc01052e4abd37",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 690
     },
     {
       "routePair": "71S:1",
       "stopCount": 20,
       "stopSequenceSha256": "c715b509b6553e105f20d29f596f2551cf8f722d3ad8b6e4b45d210f69fcc086",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 672
     },
     {
@@ -993,14 +981,14 @@
       "routePair": "N3:0",
       "stopCount": 50,
       "stopSequenceSha256": "e0edb99c8a0d3f6a0afc50bd0092031fee95ca5a9c88167bc5699bf95af63350",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 1838
     },
     {
       "routePair": "N5:0",
       "stopCount": 39,
       "stopSequenceSha256": "1dd9ef2bfa2a5b131769840329c3ba6213c19aae17a07400778480f23e531d62",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 2129
     },
     {
@@ -1011,7 +999,24 @@
       "coordinateCount": 2024
     }
   ],
-  "retainedVariants": [],
+  "retainedVariants": [
+    {
+      "routePair": "17T:0",
+      "reason": "same_zip_geometry_identical_current_routeinfo_unavailable",
+      "qualificationFailureReason": "official_routeInfo_empty",
+      "lastQualifiedAt": "2026-12-06T02:55:34.152Z",
+      "sourceGeometrySha256": "8c045eea3bfdce950fbea56f5b6e89eab3f3b16dce78c1452883ca0b44abcfe7",
+      "lastQualifiedSequenceSource": "fresh_collector_catalogue"
+    },
+    {
+      "routePair": "32T:0",
+      "reason": "same_zip_geometry_identical_current_routeinfo_unavailable",
+      "qualificationFailureReason": "official_routeInfo_empty",
+      "lastQualifiedAt": "2026-12-06T02:55:34.152Z",
+      "sourceGeometrySha256": "8c045eea3bfdce950fbea56f5b6e89eab3f3b16dce78c1452883ca0b44abcfe7",
+      "lastQualifiedSequenceSource": "fresh_collector_catalogue"
+    }
+  ],
   "serviceStopOverlay": {
     "fileName": "dsat_service_stops_20261002.json",
     "sha256": "e3ecd3e4e3a9649a39276fdf6945b95dedfd342add1fa77dd706bab8ba3bd06f",
@@ -1028,8 +1033,12 @@
     },
     "appliedOverlayIds": []
   },
-  "liveCatalogueGeneratedAt": "2026-12-06T02:55:34.152Z",
+  "liveCatalogueGeneratedAt": "2026-12-07T02:58:29.220Z",
   "rejectedVariants": [
+    {
+      "variant": "17T:0",
+      "reason": "official_routeInfo_empty"
+    },
     {
       "variant": "26A:1",
       "reason": "live_station_sequence_mismatch",
@@ -1042,6 +1051,10 @@
     {
       "variant": "2AS:0",
       "reason": "reviewed_raw_station_sequence_changed"
+    },
+    {
+      "variant": "32T:0",
+      "reason": "official_routeInfo_empty"
     },
     {
       "variant": "51B:0",
@@ -1074,16 +1087,5 @@
     "serviceStopEvidence": "data/route_geometry_overlays/dsat_service_stops_20261115.json"
   },
   "stationOrderSource": "VPS collector DSAT routeInfo; geometry does not override live station order",
-  "directionPolicy": "Official directions only; no reversed compatibility directions",
-  "routeHotfix": {
-    "routePair": "101:0",
-    "reason": "verified_same_stop_alias",
-    "stopAliases": {
-      "TEMP_17": "L17",
-      "TEMP_17_1": "L17"
-    },
-    "sourceGeometryCommit": "455d74ceaa7d4122d99413cc2613d80bed702d28",
-    "officialNetworkSegmentsChecked": 225,
-    "maxLineDistanceMeters": 1
-  }
+  "directionPolicy": "Official directions only; no reversed compatibility directions"
 }

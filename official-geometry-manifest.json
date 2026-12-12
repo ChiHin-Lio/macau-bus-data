@@ -7,8 +7,8 @@
   "zipSha256": "59871b3c5af8c1ff0b915830918d9e4f16a6cb2709572e76ac9f7f04ff003ed5",
   "fileId": 722,
   "zipBytes": 1284671,
-  "geometrySha256": "c80284cfc1b8990e96bab713d725d90978a44cd3a1170f18ea70593946f4e617",
-  "publishedAt": "2026-12-11T11:18:04.556379+00:00",
+  "geometrySha256": "723d9489667315b19b45e31056d006d24f4346b2efeff0c355a36cba20b9563e",
+  "publishedAt": "2026-12-12T04:51:01.438532+00:00",
   "qualifiedDirectionCount": 106,
   "retainedDirectionCount": 2,
   "publishedDirectionCount": 108,
@@ -750,24 +750,78 @@
     },
     {
       "routePair": "60:0",
-      "stopCount": 23,
-      "stopSequenceSha256": "d1a166918b2497d323a358fd5d6ca1ba3d81d1a93eb6a2a5bedfd849ad3ae15e",
+      "stopCount": 26,
+      "stopSequenceSha256": "6dee8c6fedac1916781461493e2bdef0e73ef8ab5309b4405135f461f713fcd7",
       "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 1256
+      "coordinateCount": 1584,
+      "sourceGeometryZipSha256": "7144c92f07e20e092b0b521d5417f039cbb38f711aae0df9422a6a00b49d6680",
+      "sourceGeometryFileId": 722,
+      "lineSha256": "5f4ae83d5d37be06a4b335c82824553bc2fafeb84be8ccf1dd911e08453871a0",
+      "sourceLiveRawStopSequenceSha256": "8dc2511fa06358236fae0907d061ded208457ce8a8152772fde722d78a17526b"
     },
     {
       "routePair": "61:0",
-      "stopCount": 7,
-      "stopSequenceSha256": "cf3125b819b382e557d96308ca7b5c0c1d46e32bfed025f626a2530e347fd3df",
+      "stopCount": 10,
+      "stopSequenceSha256": "69219d3d45de05fc0f69ab44e1762d0ae042ccbca1f47e6b944abda83cd2931e",
       "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 486
+      "coordinateCount": 760,
+      "sourceGeometryZipSha256": "7144c92f07e20e092b0b521d5417f039cbb38f711aae0df9422a6a00b49d6680",
+      "sourceGeometryFileId": 722,
+      "lineSha256": "1628d59c0393641984b5953bf574f2a723402bee005e90dfe3e3131a27f3c3ac",
+      "sourceLiveRawStopSequenceSha256": "ed25d4f4221b4e6708fb88befb98ff7d6d0ab5466459aa462258ad5e7dba1c2c"
     },
     {
       "routePair": "61:1",
-      "stopCount": 9,
-      "stopSequenceSha256": "34d1387465615387c9f4405563ba0a8611cf407fce24427b8eda11dba50f6571",
+      "stopCount": 14,
+      "stopSequenceSha256": "7ec931d8d46d6f82f7e59b573266955de1c3f0a92f06b8b38964a08e6f93919d",
       "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 344
+      "coordinateCount": 629,
+      "sourceGeometryZipSha256": "7144c92f07e20e092b0b521d5417f039cbb38f711aae0df9422a6a00b49d6680",
+      "sourceGeometryFileId": 722,
+      "lineSha256": "4ce5160ddce72863938a04886113416f55af1497f1c978858b346bcc6ff22100",
+      "sourceLiveRawStopSequenceSha256": "a82b485cfe54fa492dc1bd24da8cb678b4f7444c8b25d70cfa75b4995af94f9f",
+      "scopedStopSequenceReview": {
+        "officialRawCodes": [
+          "M803/1",
+          "M807/1",
+          "TEMP_17/1",
+          "M805/1",
+          "M247/1",
+          "M9/1",
+          "M63/1",
+          "M67/1",
+          "M65/1",
+          "M102/1",
+          "M125/1",
+          "M139/2",
+          "M184/1",
+          "M203/1",
+          "M3/4"
+        ],
+        "liveRawCodes": [
+          "M803",
+          "M807",
+          "L17",
+          "M805",
+          "M247",
+          "M9/1",
+          "M67",
+          "M65",
+          "M102",
+          "M125",
+          "M139/2",
+          "M184",
+          "M203/1",
+          "M3/4"
+        ],
+        "officialTemporaryStopAlias": {
+          "TEMP_17/1": "L17",
+          "poleId": 1116
+        },
+        "nonServiceStopOmitted": "M63/1",
+        "serviceNotice": "https://www.transmac.com.mo/route-change/tr-20261209-02/",
+        "geometryChangedByReview": false
+      }
     },
     {
       "routePair": "65:0",
@@ -1087,5 +1141,18 @@
     "serviceStopEvidence": "data/route_geometry_overlays/dsat_service_stops_20261115.json"
   },
   "stationOrderSource": "VPS collector DSAT routeInfo; geometry does not override live station order",
-  "directionPolicy": "Official directions only; no reversed compatibility directions"
+  "directionPolicy": "Official directions only; no reversed compatibility directions",
+  "targetedGeometryUpdate": {
+    "variantKeys": [
+      "60:0",
+      "61:0",
+      "61:1"
+    ],
+    "sourceZipSha256": "7144c92f07e20e092b0b521d5417f039cbb38f711aae0df9422a6a00b49d6680",
+    "sourceFileId": 722,
+    "sourceZipBytes": 1529398,
+    "liveCatalogueGeneratedAt": "2026-12-12T04:50:22.741Z",
+    "previousGlobalGeometrySha256": "c80284cfc1b8990e96bab713d725d90978a44cd3a1170f18ea70593946f4e617",
+    "baseZipRemainsForOtherVariants": "59871b3c5af8c1ff0b915830918d9e4f16a6cb2709572e76ac9f7f04ff003ed5"
+  }
 }

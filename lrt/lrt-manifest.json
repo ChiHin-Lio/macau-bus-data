@@ -12,76 +12,82 @@
     },
     "lrt-trips-friday.json": {
       "path": "lrt-trips-friday.json",
-      "sha256": "e335116447e750035c961e32938a4114458b867cfaf640ebb31f1d5570995877",
-      "size": 886864
+      "sha256": "ef23f8f693f47b4d8568a7266168f303eaab0481a637d64bcb7401834bb49e7f",
+      "size": 888533
     },
     "lrt-trips-mon_thu.json": {
       "path": "lrt-trips-mon_thu.json",
-      "sha256": "2f4c4c03e1c05a434d8ebee4295db3fca50dfd9e7a11941d243f9bb485bedc64",
-      "size": 853030
+      "sha256": "4e73703af6e26b7a51017d22d42170d5cceb80d88b01f2fed0cab1c7f5b9634b",
+      "size": 854701
     },
     "lrt-trips-sat_sun.json": {
       "path": "lrt-trips-sat_sun.json",
-      "sha256": "01b31e21fdb59ee9fe8c25757db7a6a8250711f6a11c4824f76ecb93df999bec",
-      "size": 836641
+      "sha256": "5f12e688953a757a363185339f242fd532ce131a07404c3de5ce068059f339be",
+      "size": 836665
     }
   },
-  "generatedAt": "2026-09-15T19:55:04Z",
+  "generatedAt": "2026-12-16T09:56:26Z",
   "ocr": {
-    "consensus": "dual-pass-structure-checked-row-consensus",
+    "consensus": "double-ocr-crosschecked-against-glyph-reading-and-visual-review",
     "engine": "pytesseract",
-    "passes": 2
+    "passes": 2,
+    "reviewedHours": 1560,
+    "unchangedLinesPreserved": [
+      "hengqin",
+      "seac_pai_van"
+    ],
+    "visuallyCheckedExceptionRows": 27
   },
   "schemaVersion": 1,
   "sourceAssets": [
     {
-      "effectiveAs": "2026-09",
-      "filename": "Airport__taipa__TT_AIR_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Airport__taipa__TT_AIR_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_AIR_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_AIR_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxp3a2.html",
-      "sha256": "0033be573963cf72411befd350823aabbde7d2f80fb441629f6f786d71e43f69",
+      "sha256": "4f59508c076f31446a30325f6aeabdd069c996307fd0d4329ccf35d61e17d305",
       "stationId": "Airport"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Barra__taipa__TT_BAR_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Barra__taipa__TT_BAR_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_BAR_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_BAR_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/lphpolkr.html",
-      "sha256": "653134abd47e822cf9ab29d23574e5e308e25b899f2cc304cd582f6c96499039",
+      "sha256": "04889ffae8270271d213bcd4b1dddd13b1c4dbccc057268d9ce5d14c51ec3dc1",
       "stationId": "Barra"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Cotai_East__taipa__TT_COE_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Cotai_East__taipa__TT_COE_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_COE_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_COE_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxof24.html",
-      "sha256": "8093ee82425d7e0b9d1102c1d32e4e4d4f900e960b7632fb34bcc2be65485885",
+      "sha256": "cceb5fde05736e70e68b651228546e4aacfc9c6641051fa0d35e2fb72f37908d",
       "stationId": "Cotai_East"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Cotai_West__taipa__TT_COW_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Cotai_West__taipa__TT_COW_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_COW_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_COW_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxn6qs.html",
-      "sha256": "e0027e8729523e62e84d6e8ad1ac8fe60c70ecb999fe6e3a86dddfcccd32daba",
+      "sha256": "6d880a27adf2538994632ccd502b599239b667b5f091533ebfb7de30dba0addd",
       "stationId": "Cotai_West"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "East_Asian_Games__taipa__TT_EAG_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "East_Asian_Games__taipa__TT_EAG_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_EAG_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_EAG_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxo4hs.html",
-      "sha256": "9f104446477498f1620d49732845225d27f91b8eeca22c8dba19da65b6a16812",
+      "sha256": "3d20976068008f41416f436351d243728ca9f920ff79cfe7eaa17905bebb0906",
       "stationId": "East_Asian_Games"
     },
     {
@@ -95,23 +101,23 @@
       "stationId": "Hengqin"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Jockey_Club__taipa__TT_JOC_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Jockey_Club__taipa__TT_JOC_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_JOC_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_JOC_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxjnvb.html",
-      "sha256": "38e15aba422ce8e78a51fac70515d61d6251d456b97adc5dc35944047adeda19",
+      "sha256": "6e9be402feeeb51c40e40981fcbca9ab3cf5956b8528b2ebe8bfeca8a0ff8567",
       "stationId": "Jockey_Club"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Lotus__taipa__TT_LOT_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Lotus__taipa__TT_LOT_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_LOT_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_LOT_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/m3mcu8fu.html",
-      "sha256": "3dbbfeda19394daa50ba57257b6d10e2a68b27bf6b17f3caaaad759365e60625",
+      "sha256": "fa59995b9b047b5a9e6f59033119024665c983bfd7e84d4237731aadfa25f105",
       "stationId": "Lotus"
     },
     {
@@ -125,33 +131,33 @@
       "stationId": "Lotus"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "MUST__taipa__TT_MUST_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "MUST__taipa__TT_MUST_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_MUST_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_MUST_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxottu.html",
-      "sha256": "cfb7fa69cb4819965289559bed3a4a5a77abfb18033af63c88b28a8f75bf1076",
+      "sha256": "e371dfe4dbb1f35b91ae4d52889197c1aad75bd64034da91feeafc5df4a5c479",
       "stationId": "MUST"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Ocean__taipa__TT_OCE_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Ocean__taipa__TT_OCE_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_OCE_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_OCE_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxj8xr.html",
-      "sha256": "723e8dcdcd674471e710a3eb7101ebaa2a06c7bb508cdcd1f3496602d640025b",
+      "sha256": "02586524dafafd782fd3deda1ff9bcecbaa5b6d456344b154d076cd193c706ba",
       "stationId": "Ocean"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Pai_Kok__taipa__TT_PAK_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Pai_Kok__taipa__TT_PAK_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_PAK_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_PAK_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxlnc3.html",
-      "sha256": "86caa63ad7df30a09d2ad7eda796fb5bf2928f7bc215459f79b23cc41e1dd55e",
+      "sha256": "e55ebd09f5d9a2cc6fbb1da63a9b76d8b7f3608683466d4943a306d508881f20",
       "stationId": "Pai_Kok"
     },
     {
@@ -165,33 +171,33 @@
       "stationId": "Seac_Pai_Van"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Stadium__taipa__TT_STA_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Stadium__taipa__TT_STA_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_STA_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_STA_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxlbxk.html",
-      "sha256": "c097a5c047e3027b3dca3bb070a84bca59c308687faac3b1468fca276289c305",
+      "sha256": "c17967d0104d9bfe97becec14f60bb5c4ca7ec4b185407884b1e92292a178b9b",
       "stationId": "Stadium"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Taipa_Ferry_Terminal__taipa__TT_TFT_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Taipa_Ferry_Terminal__taipa__TT_TFT_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_TFT_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_TFT_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/kblxpddy.html",
-      "sha256": "95b9c32df867b0715aa19468463c26e165f0021292d2b6ba5576528b3ab8a593",
+      "sha256": "db9437827940217a4a4f0f21f465b50f6c59564522974e45746e187456c48938",
       "stationId": "Taipa_Ferry_Terminal"
     },
     {
-      "effectiveAs": "2026-09",
-      "filename": "Union_Hospital__taipa__TT_HU_2026_09_V2.jpg",
+      "effectiveAs": "2026-12",
+      "filename": "Union_Hospital__taipa__TT_HU_2026_12.jpg",
       "heading": "",
-      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_09/TT_HU_2026_09_V2.jpg",
+      "imageUrl": "https://www.mlm.com.mo/images/stations/TimeTable/2026_12/TT_HU_2026_12.jpg",
       "lineId": "taipa",
       "pageUrl": "https://www.mlm.com.mo/tc/station_locationDetail/article/m2naox9f.html",
-      "sha256": "f2144bed7553bd81809ef652769fcc1ea54ddd50a6196d3d0ed648f7d36ccb05",
+      "sha256": "d57dc73bf821847d2d63e6823db112edf673554d57366d7d421753f567651915",
       "stationId": "Union_Hospital"
     },
     {
@@ -205,7 +211,7 @@
       "stationId": "Union_Hospital"
     }
   ],
-  "sourceUpdatedAt": "2026-09",
+  "sourceUpdatedAt": "2026-12",
   "sourceUrl": "https://www.mlm.com.mo/tc/route.html",
-  "version": "2026-09-028355cc29a0"
+  "version": "2026-12-7a72a48f192f"
 }

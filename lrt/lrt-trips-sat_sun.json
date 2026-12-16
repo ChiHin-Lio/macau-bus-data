@@ -25652,48 +25652,48 @@
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 485,
-        "departureMinutes": 485,
+        "arrivalMinutes": 479,
+        "departureMinutes": 479,
         "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 481,
+        "departureMinutes": 481,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 483,
+        "departureMinutes": 483,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 484,
+        "departureMinutes": 484,
+        "stationId": "Union_Hospital"
       },
       {
         "arrivalMinutes": 487,
         "departureMinutes": 487,
-        "stationId": "Cotai_West"
+        "stationId": "East_Asian_Games"
       },
       {
-        "arrivalMinutes": 489,
-        "departureMinutes": 489,
-        "stationId": "Lotus"
+        "arrivalMinutes": 488,
+        "departureMinutes": 488,
+        "stationId": "Cotai_East"
       },
       {
-        "arrivalMinutes": 490,
-        "departureMinutes": 490,
-        "stationId": "Union_Hospital"
+        "arrivalMinutes": 491,
+        "departureMinutes": 491,
+        "stationId": "MUST"
       },
       {
         "arrivalMinutes": 493,
         "departureMinutes": 493,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 494,
-        "departureMinutes": 494,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 497,
-        "departureMinutes": 497,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 499,
-        "departureMinutes": 499,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 501,
-        "departureMinutes": 501,
+        "arrivalMinutes": 495,
+        "departureMinutes": 495,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -26198,13 +26198,13 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 541,
-        "departureMinutes": 541,
+        "arrivalMinutes": 535,
+        "departureMinutes": 535,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 543,
-        "departureMinutes": 543,
+        "arrivalMinutes": 537,
+        "departureMinutes": 537,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -26256,28 +26256,28 @@
         "stationId": "Union_Hospital"
       },
       {
-        "arrivalMinutes": 541,
-        "departureMinutes": 541,
+        "arrivalMinutes": 535,
+        "departureMinutes": 535,
         "stationId": "East_Asian_Games"
       },
       {
-        "arrivalMinutes": 542,
-        "departureMinutes": 542,
+        "arrivalMinutes": 536,
+        "departureMinutes": 536,
         "stationId": "Cotai_East"
       },
       {
-        "arrivalMinutes": 545,
-        "departureMinutes": 545,
+        "arrivalMinutes": 539,
+        "departureMinutes": 539,
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 547,
-        "departureMinutes": 547,
+        "arrivalMinutes": 541,
+        "departureMinutes": 541,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 549,
-        "departureMinutes": 549,
+        "arrivalMinutes": 543,
+        "departureMinutes": 543,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -26311,6 +26311,79 @@
       {
         "arrivalMinutes": 533,
         "departureMinutes": 533,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 535,
+        "departureMinutes": 535,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 537,
+        "departureMinutes": 537,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 538,
+        "departureMinutes": 538,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 541,
+        "departureMinutes": 541,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 542,
+        "departureMinutes": 542,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 545,
+        "departureMinutes": 545,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 547,
+        "departureMinutes": 547,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 549,
+        "departureMinutes": 549,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0021",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 528,
+        "departureMinutes": 528,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 532,
+        "departureMinutes": 532,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 534,
+        "departureMinutes": 534,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 537,
+        "departureMinutes": 537,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 539,
+        "departureMinutes": 539,
         "stationId": "Pai_Kok"
       },
       {
@@ -26351,79 +26424,6 @@
       {
         "arrivalMinutes": 555,
         "departureMinutes": 555,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0021",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 528,
-        "departureMinutes": 528,
-        "stationId": "Barra"
-      },
-      {
-        "arrivalMinutes": 532,
-        "departureMinutes": 532,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 540,
-        "departureMinutes": 540,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 543,
-        "departureMinutes": 543,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 545,
-        "departureMinutes": 545,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 547,
-        "departureMinutes": 547,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 549,
-        "departureMinutes": 549,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 550,
-        "departureMinutes": 550,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 553,
-        "departureMinutes": 553,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 554,
-        "departureMinutes": 554,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 557,
-        "departureMinutes": 557,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 559,
-        "departureMinutes": 559,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 561,
-        "departureMinutes": 561,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -30309,79 +30309,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 927,
-        "departureMinutes": 927,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 929,
-        "departureMinutes": 929,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 931,
-        "departureMinutes": 931,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 933,
-        "departureMinutes": 933,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 935,
-        "departureMinutes": 935,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 937,
-        "departureMinutes": 937,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 939,
-        "departureMinutes": 939,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 941,
-        "departureMinutes": 941,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 943,
-        "departureMinutes": 943,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 945,
-        "departureMinutes": 945,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 947,
-        "departureMinutes": 947,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 949,
-        "departureMinutes": 949,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0076",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 932,
-        "departureMinutes": 932,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 932,
         "departureMinutes": 932,
         "stationId": "Ocean"
@@ -30442,7 +30369,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0077",
+    "id": "taipa-forward-sat_sun-0076",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -30450,8 +30377,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 937,
-        "departureMinutes": 937,
+        "arrivalMinutes": 932,
+        "departureMinutes": 932,
         "stationId": "Barra"
       },
       {
@@ -30515,7 +30442,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0078",
+    "id": "taipa-forward-sat_sun-0077",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -30523,8 +30450,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 942,
-        "departureMinutes": 942,
+        "arrivalMinutes": 937,
+        "departureMinutes": 937,
         "stationId": "Barra"
       },
       {
@@ -30588,7 +30515,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0079",
+    "id": "taipa-forward-sat_sun-0078",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -30596,8 +30523,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 947,
-        "departureMinutes": 947,
+        "arrivalMinutes": 942,
+        "departureMinutes": 942,
         "stationId": "Barra"
       },
       {
@@ -30623,6 +30550,79 @@
       {
         "arrivalMinutes": 955,
         "departureMinutes": 955,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 957,
+        "departureMinutes": 957,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 959,
+        "departureMinutes": 959,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 961,
+        "departureMinutes": 961,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 963,
+        "departureMinutes": 963,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 965,
+        "departureMinutes": 965,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 967,
+        "departureMinutes": 967,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 969,
+        "departureMinutes": 969,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0079",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 947,
+        "departureMinutes": 947,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 952,
+        "departureMinutes": 952,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 954,
+        "departureMinutes": 954,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 956,
+        "departureMinutes": 956,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 958,
+        "departureMinutes": 958,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 960,
+        "departureMinutes": 960,
         "stationId": "Cotai_West"
       },
       {
@@ -30674,13 +30674,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 952,
-        "departureMinutes": 952,
+        "arrivalMinutes": 957,
+        "departureMinutes": 957,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 954,
-        "departureMinutes": 954,
+        "arrivalMinutes": 959,
+        "departureMinutes": 959,
         "stationId": "Jockey_Club"
       },
       {
@@ -30747,8 +30747,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 957,
-        "departureMinutes": 957,
+        "arrivalMinutes": 962,
+        "departureMinutes": 962,
         "stationId": "Ocean"
       },
       {
@@ -30820,79 +30820,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 962,
-        "departureMinutes": 962,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 964,
-        "departureMinutes": 964,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 966,
-        "departureMinutes": 966,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 968,
-        "departureMinutes": 968,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 970,
-        "departureMinutes": 970,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 972,
-        "departureMinutes": 972,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 974,
-        "departureMinutes": 974,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 976,
-        "departureMinutes": 976,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 978,
-        "departureMinutes": 978,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 980,
-        "departureMinutes": 980,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 982,
-        "departureMinutes": 982,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 984,
-        "departureMinutes": 984,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0083",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 967,
-        "departureMinutes": 967,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 967,
         "departureMinutes": 967,
         "stationId": "Ocean"
@@ -30953,7 +30880,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0084",
+    "id": "taipa-forward-sat_sun-0083",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -30961,8 +30888,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 972,
-        "departureMinutes": 972,
+        "arrivalMinutes": 967,
+        "departureMinutes": 967,
         "stationId": "Barra"
       },
       {
@@ -31026,7 +30953,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0085",
+    "id": "taipa-forward-sat_sun-0084",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31034,8 +30961,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 977,
-        "departureMinutes": 977,
+        "arrivalMinutes": 972,
+        "departureMinutes": 972,
         "stationId": "Barra"
       },
       {
@@ -31099,7 +31026,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0086",
+    "id": "taipa-forward-sat_sun-0085",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31107,8 +31034,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 982,
-        "departureMinutes": 982,
+        "arrivalMinutes": 977,
+        "departureMinutes": 977,
         "stationId": "Barra"
       },
       {
@@ -31172,7 +31099,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0087",
+    "id": "taipa-forward-sat_sun-0086",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31180,8 +31107,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 987,
-        "departureMinutes": 987,
+        "arrivalMinutes": 982,
+        "departureMinutes": 982,
         "stationId": "Barra"
       },
       {
@@ -31235,17 +31162,17 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1012,
-        "departureMinutes": 1012,
+        "arrivalMinutes": 1007,
+        "departureMinutes": 1007,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1014,
-        "departureMinutes": 1014,
+        "arrivalMinutes": 1009,
+        "departureMinutes": 1009,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0088",
+    "id": "taipa-forward-sat_sun-0087",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31253,8 +31180,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 992,
-        "departureMinutes": 992,
+        "arrivalMinutes": 987,
+        "departureMinutes": 987,
         "stationId": "Barra"
       },
       {
@@ -31290,6 +31217,79 @@
       {
         "arrivalMinutes": 1004,
         "departureMinutes": 1004,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1006,
+        "departureMinutes": 1006,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1008,
+        "departureMinutes": 1008,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1010,
+        "departureMinutes": 1010,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1012,
+        "departureMinutes": 1012,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1014,
+        "departureMinutes": 1014,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0088",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 992,
+        "departureMinutes": 992,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 997,
+        "departureMinutes": 997,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 999,
+        "departureMinutes": 999,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1001,
+        "departureMinutes": 1001,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1003,
+        "departureMinutes": 1003,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1005,
+        "departureMinutes": 1005,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1007,
+        "departureMinutes": 1007,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1009,
+        "departureMinutes": 1009,
         "stationId": "Union_Hospital"
       },
       {
@@ -31331,23 +31331,23 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 997,
-        "departureMinutes": 997,
+        "arrivalMinutes": 1002,
+        "departureMinutes": 1002,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 999,
-        "departureMinutes": 999,
+        "arrivalMinutes": 1004,
+        "departureMinutes": 1004,
         "stationId": "Jockey_Club"
       },
       {
-        "arrivalMinutes": 1001,
-        "departureMinutes": 1001,
+        "arrivalMinutes": 1006,
+        "departureMinutes": 1006,
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 1003,
-        "departureMinutes": 1003,
+        "arrivalMinutes": 1008,
+        "departureMinutes": 1008,
         "stationId": "Pai_Kok"
       },
       {
@@ -31404,13 +31404,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1002,
-        "departureMinutes": 1002,
+        "arrivalMinutes": 1007,
+        "departureMinutes": 1007,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1004,
-        "departureMinutes": 1004,
+        "arrivalMinutes": 1009,
+        "departureMinutes": 1009,
         "stationId": "Jockey_Club"
       },
       {
@@ -31477,8 +31477,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1007,
-        "departureMinutes": 1007,
+        "arrivalMinutes": 1012,
+        "departureMinutes": 1012,
         "stationId": "Ocean"
       },
       {
@@ -31550,79 +31550,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1012,
-        "departureMinutes": 1012,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1014,
-        "departureMinutes": 1014,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1016,
-        "departureMinutes": 1016,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1018,
-        "departureMinutes": 1018,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1020,
-        "departureMinutes": 1020,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1022,
-        "departureMinutes": 1022,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1024,
-        "departureMinutes": 1024,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1026,
-        "departureMinutes": 1026,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1028,
-        "departureMinutes": 1028,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1030,
-        "departureMinutes": 1030,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1032,
-        "departureMinutes": 1032,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1034,
-        "departureMinutes": 1034,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0093",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1017,
-        "departureMinutes": 1017,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 1017,
         "departureMinutes": 1017,
         "stationId": "Ocean"
@@ -31683,7 +31610,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0094",
+    "id": "taipa-forward-sat_sun-0093",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31691,8 +31618,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1022,
-        "departureMinutes": 1022,
+        "arrivalMinutes": 1017,
+        "departureMinutes": 1017,
         "stationId": "Barra"
       },
       {
@@ -31756,7 +31683,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0095",
+    "id": "taipa-forward-sat_sun-0094",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31764,8 +31691,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1027,
-        "departureMinutes": 1027,
+        "arrivalMinutes": 1022,
+        "departureMinutes": 1022,
         "stationId": "Barra"
       },
       {
@@ -31829,7 +31756,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0096",
+    "id": "taipa-forward-sat_sun-0095",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31837,8 +31764,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1032,
-        "departureMinutes": 1032,
+        "arrivalMinutes": 1027,
+        "departureMinutes": 1027,
         "stationId": "Barra"
       },
       {
@@ -31902,7 +31829,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0097",
+    "id": "taipa-forward-sat_sun-0096",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31910,8 +31837,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1037,
-        "departureMinutes": 1037,
+        "arrivalMinutes": 1032,
+        "departureMinutes": 1032,
         "stationId": "Barra"
       },
       {
@@ -31975,7 +31902,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0098",
+    "id": "taipa-forward-sat_sun-0097",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -31983,8 +31910,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1042,
-        "departureMinutes": 1042,
+        "arrivalMinutes": 1037,
+        "departureMinutes": 1037,
         "stationId": "Barra"
       },
       {
@@ -32048,7 +31975,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0099",
+    "id": "taipa-forward-sat_sun-0098",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32056,8 +31983,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1047,
-        "departureMinutes": 1047,
+        "arrivalMinutes": 1042,
+        "departureMinutes": 1042,
         "stationId": "Barra"
       },
       {
@@ -32111,17 +32038,17 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1072,
-        "departureMinutes": 1072,
+        "arrivalMinutes": 1067,
+        "departureMinutes": 1067,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1074,
-        "departureMinutes": 1074,
+        "arrivalMinutes": 1069,
+        "departureMinutes": 1069,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0100",
+    "id": "taipa-forward-sat_sun-0099",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32129,8 +32056,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1052,
-        "departureMinutes": 1052,
+        "arrivalMinutes": 1047,
+        "departureMinutes": 1047,
         "stationId": "Barra"
       },
       {
@@ -32166,6 +32093,79 @@
       {
         "arrivalMinutes": 1064,
         "departureMinutes": 1064,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1066,
+        "departureMinutes": 1066,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1068,
+        "departureMinutes": 1068,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1070,
+        "departureMinutes": 1070,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1072,
+        "departureMinutes": 1072,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1074,
+        "departureMinutes": 1074,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0100",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1052,
+        "departureMinutes": 1052,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1057,
+        "departureMinutes": 1057,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1059,
+        "departureMinutes": 1059,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1061,
+        "departureMinutes": 1061,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1063,
+        "departureMinutes": 1063,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1065,
+        "departureMinutes": 1065,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1067,
+        "departureMinutes": 1067,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1069,
+        "departureMinutes": 1069,
         "stationId": "Union_Hospital"
       },
       {
@@ -32207,23 +32207,23 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1057,
-        "departureMinutes": 1057,
+        "arrivalMinutes": 1062,
+        "departureMinutes": 1062,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1059,
-        "departureMinutes": 1059,
+        "arrivalMinutes": 1064,
+        "departureMinutes": 1064,
         "stationId": "Jockey_Club"
       },
       {
-        "arrivalMinutes": 1061,
-        "departureMinutes": 1061,
+        "arrivalMinutes": 1066,
+        "departureMinutes": 1066,
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 1063,
-        "departureMinutes": 1063,
+        "arrivalMinutes": 1068,
+        "departureMinutes": 1068,
         "stationId": "Pai_Kok"
       },
       {
@@ -32280,13 +32280,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1062,
-        "departureMinutes": 1062,
+        "arrivalMinutes": 1067,
+        "departureMinutes": 1067,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1064,
-        "departureMinutes": 1064,
+        "arrivalMinutes": 1069,
+        "departureMinutes": 1069,
         "stationId": "Jockey_Club"
       },
       {
@@ -32353,8 +32353,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1067,
-        "departureMinutes": 1067,
+        "arrivalMinutes": 1072,
+        "departureMinutes": 1072,
         "stationId": "Ocean"
       },
       {
@@ -32426,79 +32426,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1072,
-        "departureMinutes": 1072,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1074,
-        "departureMinutes": 1074,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1076,
-        "departureMinutes": 1076,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1078,
-        "departureMinutes": 1078,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1080,
-        "departureMinutes": 1080,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1082,
-        "departureMinutes": 1082,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1084,
-        "departureMinutes": 1084,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1086,
-        "departureMinutes": 1086,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1088,
-        "departureMinutes": 1088,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1090,
-        "departureMinutes": 1090,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1092,
-        "departureMinutes": 1092,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1094,
-        "departureMinutes": 1094,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0105",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1077,
-        "departureMinutes": 1077,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 1077,
         "departureMinutes": 1077,
         "stationId": "Ocean"
@@ -32559,7 +32486,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0106",
+    "id": "taipa-forward-sat_sun-0105",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32567,8 +32494,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1082,
-        "departureMinutes": 1082,
+        "arrivalMinutes": 1077,
+        "departureMinutes": 1077,
         "stationId": "Barra"
       },
       {
@@ -32632,7 +32559,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0107",
+    "id": "taipa-forward-sat_sun-0106",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32640,8 +32567,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1087,
-        "departureMinutes": 1087,
+        "arrivalMinutes": 1082,
+        "departureMinutes": 1082,
         "stationId": "Barra"
       },
       {
@@ -32705,7 +32632,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0108",
+    "id": "taipa-forward-sat_sun-0107",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32713,8 +32640,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1092,
-        "departureMinutes": 1092,
+        "arrivalMinutes": 1087,
+        "departureMinutes": 1087,
         "stationId": "Barra"
       },
       {
@@ -32778,7 +32705,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0109",
+    "id": "taipa-forward-sat_sun-0108",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32786,8 +32713,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1097,
-        "departureMinutes": 1097,
+        "arrivalMinutes": 1092,
+        "departureMinutes": 1092,
         "stationId": "Barra"
       },
       {
@@ -32851,7 +32778,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0110",
+    "id": "taipa-forward-sat_sun-0109",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32859,8 +32786,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1102,
-        "departureMinutes": 1102,
+        "arrivalMinutes": 1097,
+        "departureMinutes": 1097,
         "stationId": "Barra"
       },
       {
@@ -32924,7 +32851,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0111",
+    "id": "taipa-forward-sat_sun-0110",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -32932,8 +32859,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1107,
-        "departureMinutes": 1107,
+        "arrivalMinutes": 1102,
+        "departureMinutes": 1102,
         "stationId": "Barra"
       },
       {
@@ -32987,17 +32914,17 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1132,
-        "departureMinutes": 1132,
+        "arrivalMinutes": 1127,
+        "departureMinutes": 1127,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1134,
-        "departureMinutes": 1134,
+        "arrivalMinutes": 1129,
+        "departureMinutes": 1129,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0112",
+    "id": "taipa-forward-sat_sun-0111",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33005,8 +32932,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1112,
-        "departureMinutes": 1112,
+        "arrivalMinutes": 1107,
+        "departureMinutes": 1107,
         "stationId": "Barra"
       },
       {
@@ -33042,6 +32969,79 @@
       {
         "arrivalMinutes": 1124,
         "departureMinutes": 1124,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1126,
+        "departureMinutes": 1126,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1128,
+        "departureMinutes": 1128,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1130,
+        "departureMinutes": 1130,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1132,
+        "departureMinutes": 1132,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1134,
+        "departureMinutes": 1134,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0112",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1112,
+        "departureMinutes": 1112,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1117,
+        "departureMinutes": 1117,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1119,
+        "departureMinutes": 1119,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1121,
+        "departureMinutes": 1121,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1123,
+        "departureMinutes": 1123,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1125,
+        "departureMinutes": 1125,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1127,
+        "departureMinutes": 1127,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1129,
+        "departureMinutes": 1129,
         "stationId": "Union_Hospital"
       },
       {
@@ -33083,23 +33083,23 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1117,
-        "departureMinutes": 1117,
+        "arrivalMinutes": 1122,
+        "departureMinutes": 1122,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1119,
-        "departureMinutes": 1119,
+        "arrivalMinutes": 1124,
+        "departureMinutes": 1124,
         "stationId": "Jockey_Club"
       },
       {
-        "arrivalMinutes": 1121,
-        "departureMinutes": 1121,
+        "arrivalMinutes": 1126,
+        "departureMinutes": 1126,
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 1123,
-        "departureMinutes": 1123,
+        "arrivalMinutes": 1128,
+        "departureMinutes": 1128,
         "stationId": "Pai_Kok"
       },
       {
@@ -33156,13 +33156,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1122,
-        "departureMinutes": 1122,
+        "arrivalMinutes": 1127,
+        "departureMinutes": 1127,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1124,
-        "departureMinutes": 1124,
+        "arrivalMinutes": 1129,
+        "departureMinutes": 1129,
         "stationId": "Jockey_Club"
       },
       {
@@ -33229,8 +33229,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1127,
-        "departureMinutes": 1127,
+        "arrivalMinutes": 1132,
+        "departureMinutes": 1132,
         "stationId": "Ocean"
       },
       {
@@ -33302,79 +33302,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1132,
-        "departureMinutes": 1132,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1134,
-        "departureMinutes": 1134,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1136,
-        "departureMinutes": 1136,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1138,
-        "departureMinutes": 1138,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1140,
-        "departureMinutes": 1140,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1142,
-        "departureMinutes": 1142,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1144,
-        "departureMinutes": 1144,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1146,
-        "departureMinutes": 1146,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1148,
-        "departureMinutes": 1148,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1150,
-        "departureMinutes": 1150,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1152,
-        "departureMinutes": 1152,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1154,
-        "departureMinutes": 1154,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0117",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1137,
-        "departureMinutes": 1137,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 1137,
         "departureMinutes": 1137,
         "stationId": "Ocean"
@@ -33435,7 +33362,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0118",
+    "id": "taipa-forward-sat_sun-0117",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33443,8 +33370,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1142,
-        "departureMinutes": 1142,
+        "arrivalMinutes": 1137,
+        "departureMinutes": 1137,
         "stationId": "Barra"
       },
       {
@@ -33508,7 +33435,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0119",
+    "id": "taipa-forward-sat_sun-0118",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33516,8 +33443,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1147,
-        "departureMinutes": 1147,
+        "arrivalMinutes": 1142,
+        "departureMinutes": 1142,
         "stationId": "Barra"
       },
       {
@@ -33581,7 +33508,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0120",
+    "id": "taipa-forward-sat_sun-0119",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33589,8 +33516,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1152,
-        "departureMinutes": 1152,
+        "arrivalMinutes": 1147,
+        "departureMinutes": 1147,
         "stationId": "Barra"
       },
       {
@@ -33654,7 +33581,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0121",
+    "id": "taipa-forward-sat_sun-0120",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33662,8 +33589,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1157,
-        "departureMinutes": 1157,
+        "arrivalMinutes": 1152,
+        "departureMinutes": 1152,
         "stationId": "Barra"
       },
       {
@@ -33727,7 +33654,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0122",
+    "id": "taipa-forward-sat_sun-0121",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33735,8 +33662,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1162,
-        "departureMinutes": 1162,
+        "arrivalMinutes": 1157,
+        "departureMinutes": 1157,
         "stationId": "Barra"
       },
       {
@@ -33800,7 +33727,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0123",
+    "id": "taipa-forward-sat_sun-0122",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33808,8 +33735,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1167,
-        "departureMinutes": 1167,
+        "arrivalMinutes": 1162,
+        "departureMinutes": 1162,
         "stationId": "Barra"
       },
       {
@@ -33863,17 +33790,17 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1192,
-        "departureMinutes": 1192,
+        "arrivalMinutes": 1187,
+        "departureMinutes": 1187,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1194,
-        "departureMinutes": 1194,
+        "arrivalMinutes": 1189,
+        "departureMinutes": 1189,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0124",
+    "id": "taipa-forward-sat_sun-0123",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -33881,8 +33808,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1172,
-        "departureMinutes": 1172,
+        "arrivalMinutes": 1167,
+        "departureMinutes": 1167,
         "stationId": "Barra"
       },
       {
@@ -33918,6 +33845,79 @@
       {
         "arrivalMinutes": 1184,
         "departureMinutes": 1184,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1186,
+        "departureMinutes": 1186,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1188,
+        "departureMinutes": 1188,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1190,
+        "departureMinutes": 1190,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1192,
+        "departureMinutes": 1192,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1194,
+        "departureMinutes": 1194,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0124",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1172,
+        "departureMinutes": 1172,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1177,
+        "departureMinutes": 1177,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1179,
+        "departureMinutes": 1179,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1181,
+        "departureMinutes": 1181,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1183,
+        "departureMinutes": 1183,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1185,
+        "departureMinutes": 1185,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1187,
+        "departureMinutes": 1187,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1189,
+        "departureMinutes": 1189,
         "stationId": "Union_Hospital"
       },
       {
@@ -33959,23 +33959,23 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1177,
-        "departureMinutes": 1177,
+        "arrivalMinutes": 1182,
+        "departureMinutes": 1182,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1179,
-        "departureMinutes": 1179,
+        "arrivalMinutes": 1184,
+        "departureMinutes": 1184,
         "stationId": "Jockey_Club"
       },
       {
-        "arrivalMinutes": 1181,
-        "departureMinutes": 1181,
+        "arrivalMinutes": 1186,
+        "departureMinutes": 1186,
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 1183,
-        "departureMinutes": 1183,
+        "arrivalMinutes": 1188,
+        "departureMinutes": 1188,
         "stationId": "Pai_Kok"
       },
       {
@@ -34032,13 +34032,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1182,
-        "departureMinutes": 1182,
+        "arrivalMinutes": 1187,
+        "departureMinutes": 1187,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1184,
-        "departureMinutes": 1184,
+        "arrivalMinutes": 1189,
+        "departureMinutes": 1189,
         "stationId": "Jockey_Club"
       },
       {
@@ -34105,8 +34105,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1187,
-        "departureMinutes": 1187,
+        "arrivalMinutes": 1192,
+        "departureMinutes": 1192,
         "stationId": "Ocean"
       },
       {
@@ -34178,79 +34178,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1192,
-        "departureMinutes": 1192,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1194,
-        "departureMinutes": 1194,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1196,
-        "departureMinutes": 1196,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1198,
-        "departureMinutes": 1198,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1200,
-        "departureMinutes": 1200,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1202,
-        "departureMinutes": 1202,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1204,
-        "departureMinutes": 1204,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1206,
-        "departureMinutes": 1206,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1208,
-        "departureMinutes": 1208,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1210,
-        "departureMinutes": 1210,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1212,
-        "departureMinutes": 1212,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1214,
-        "departureMinutes": 1214,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0129",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1197,
-        "departureMinutes": 1197,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 1197,
         "departureMinutes": 1197,
         "stationId": "Ocean"
@@ -34311,7 +34238,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0130",
+    "id": "taipa-forward-sat_sun-0129",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34319,8 +34246,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1202,
-        "departureMinutes": 1202,
+        "arrivalMinutes": 1197,
+        "departureMinutes": 1197,
         "stationId": "Barra"
       },
       {
@@ -34384,7 +34311,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0131",
+    "id": "taipa-forward-sat_sun-0130",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34392,8 +34319,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1207,
-        "departureMinutes": 1207,
+        "arrivalMinutes": 1202,
+        "departureMinutes": 1202,
         "stationId": "Barra"
       },
       {
@@ -34457,7 +34384,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0132",
+    "id": "taipa-forward-sat_sun-0131",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34465,8 +34392,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1212,
-        "departureMinutes": 1212,
+        "arrivalMinutes": 1207,
+        "departureMinutes": 1207,
         "stationId": "Barra"
       },
       {
@@ -34530,7 +34457,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0133",
+    "id": "taipa-forward-sat_sun-0132",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34538,8 +34465,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1217,
-        "departureMinutes": 1217,
+        "arrivalMinutes": 1212,
+        "departureMinutes": 1212,
         "stationId": "Barra"
       },
       {
@@ -34603,7 +34530,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0134",
+    "id": "taipa-forward-sat_sun-0133",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34611,8 +34538,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1222,
-        "departureMinutes": 1222,
+        "arrivalMinutes": 1217,
+        "departureMinutes": 1217,
         "stationId": "Barra"
       },
       {
@@ -34676,7 +34603,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0135",
+    "id": "taipa-forward-sat_sun-0134",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34684,8 +34611,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1227,
-        "departureMinutes": 1227,
+        "arrivalMinutes": 1222,
+        "departureMinutes": 1222,
         "stationId": "Barra"
       },
       {
@@ -34739,17 +34666,17 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1252,
-        "departureMinutes": 1252,
+        "arrivalMinutes": 1247,
+        "departureMinutes": 1247,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1254,
-        "departureMinutes": 1254,
+        "arrivalMinutes": 1249,
+        "departureMinutes": 1249,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0136",
+    "id": "taipa-forward-sat_sun-0135",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -34757,8 +34684,8 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1232,
-        "departureMinutes": 1232,
+        "arrivalMinutes": 1227,
+        "departureMinutes": 1227,
         "stationId": "Barra"
       },
       {
@@ -34794,6 +34721,79 @@
       {
         "arrivalMinutes": 1244,
         "departureMinutes": 1244,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1246,
+        "departureMinutes": 1246,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1248,
+        "departureMinutes": 1248,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1250,
+        "departureMinutes": 1250,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1252,
+        "departureMinutes": 1252,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1254,
+        "departureMinutes": 1254,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0136",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1232,
+        "departureMinutes": 1232,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1237,
+        "departureMinutes": 1237,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1239,
+        "departureMinutes": 1239,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1241,
+        "departureMinutes": 1241,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1243,
+        "departureMinutes": 1243,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1245,
+        "departureMinutes": 1245,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1247,
+        "departureMinutes": 1247,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1249,
+        "departureMinutes": 1249,
         "stationId": "Union_Hospital"
       },
       {
@@ -34835,23 +34835,23 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1237,
-        "departureMinutes": 1237,
+        "arrivalMinutes": 1242,
+        "departureMinutes": 1242,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1239,
-        "departureMinutes": 1239,
+        "arrivalMinutes": 1244,
+        "departureMinutes": 1244,
         "stationId": "Jockey_Club"
       },
       {
-        "arrivalMinutes": 1241,
-        "departureMinutes": 1241,
+        "arrivalMinutes": 1246,
+        "departureMinutes": 1246,
         "stationId": "Stadium"
       },
       {
-        "arrivalMinutes": 1243,
-        "departureMinutes": 1243,
+        "arrivalMinutes": 1248,
+        "departureMinutes": 1248,
         "stationId": "Pai_Kok"
       },
       {
@@ -34908,13 +34908,13 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1242,
-        "departureMinutes": 1242,
+        "arrivalMinutes": 1247,
+        "departureMinutes": 1247,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1244,
-        "departureMinutes": 1244,
+        "arrivalMinutes": 1249,
+        "departureMinutes": 1249,
         "stationId": "Jockey_Club"
       },
       {
@@ -34981,8 +34981,8 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1247,
-        "departureMinutes": 1247,
+        "arrivalMinutes": 1252,
+        "departureMinutes": 1252,
         "stationId": "Ocean"
       },
       {
@@ -35054,79 +35054,6 @@
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1252,
-        "departureMinutes": 1252,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1254,
-        "departureMinutes": 1254,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1256,
-        "departureMinutes": 1256,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1258,
-        "departureMinutes": 1258,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1260,
-        "departureMinutes": 1260,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1262,
-        "departureMinutes": 1262,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1264,
-        "departureMinutes": 1264,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1266,
-        "departureMinutes": 1266,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1268,
-        "departureMinutes": 1268,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1270,
-        "departureMinutes": 1270,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1272,
-        "departureMinutes": 1272,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1274,
-        "departureMinutes": 1274,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0141",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1257,
-        "departureMinutes": 1257,
-        "stationId": "Barra"
-      },
-      {
         "arrivalMinutes": 1257,
         "departureMinutes": 1257,
         "stationId": "Ocean"
@@ -35184,6 +35111,79 @@
       {
         "arrivalMinutes": 1279,
         "departureMinutes": 1279,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0141",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1257,
+        "departureMinutes": 1257,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1262,
+        "departureMinutes": 1262,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1264,
+        "departureMinutes": 1264,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1266,
+        "departureMinutes": 1266,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1268,
+        "departureMinutes": 1268,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1270,
+        "departureMinutes": 1270,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1272,
+        "departureMinutes": 1272,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1274,
+        "departureMinutes": 1274,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1276,
+        "departureMinutes": 1276,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1278,
+        "departureMinutes": 1278,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1280,
+        "departureMinutes": 1280,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1282,
+        "departureMinutes": 1282,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1284,
+        "departureMinutes": 1284,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -35542,13 +35542,13 @@
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1318,
-        "departureMinutes": 1318,
+        "arrivalMinutes": 1312,
+        "departureMinutes": 1312,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1320,
-        "departureMinutes": 1320,
+        "arrivalMinutes": 1314,
+        "departureMinutes": 1314,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -35600,28 +35600,28 @@
         "stationId": "Union_Hospital"
       },
       {
+        "arrivalMinutes": 1312,
+        "departureMinutes": 1312,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1314,
+        "departureMinutes": 1314,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1316,
+        "departureMinutes": 1316,
+        "stationId": "MUST"
+      },
+      {
         "arrivalMinutes": 1318,
         "departureMinutes": 1318,
-        "stationId": "East_Asian_Games"
+        "stationId": "Airport"
       },
       {
         "arrivalMinutes": 1320,
         "departureMinutes": 1320,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1322,
-        "departureMinutes": 1322,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1324,
-        "departureMinutes": 1324,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1326,
-        "departureMinutes": 1326,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -35658,6 +35658,79 @@
         "stationId": "Pai_Kok"
       },
       {
+        "arrivalMinutes": 1312,
+        "departureMinutes": 1312,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1314,
+        "departureMinutes": 1314,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1316,
+        "departureMinutes": 1316,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1318,
+        "departureMinutes": 1318,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1320,
+        "departureMinutes": 1320,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1322,
+        "departureMinutes": 1322,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1324,
+        "departureMinutes": 1324,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1326,
+        "departureMinutes": 1326,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0149",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1305,
+        "departureMinutes": 1305,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1310,
+        "departureMinutes": 1310,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1312,
+        "departureMinutes": 1312,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1314,
+        "departureMinutes": 1314,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1316,
+        "departureMinutes": 1316,
+        "stationId": "Pai_Kok"
+      },
+      {
         "arrivalMinutes": 1318,
         "departureMinutes": 1318,
         "stationId": "Cotai_West"
@@ -35698,7 +35771,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0149",
+    "id": "taipa-forward-sat_sun-0150",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -35706,18 +35779,18 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1305,
-        "departureMinutes": 1305,
+        "arrivalMinutes": 1311,
+        "departureMinutes": 1311,
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1310,
-        "departureMinutes": 1310,
+        "arrivalMinutes": 1316,
+        "departureMinutes": 1316,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1312,
-        "departureMinutes": 1312,
+        "arrivalMinutes": 1318,
+        "departureMinutes": 1318,
         "stationId": "Jockey_Club"
       },
       {
@@ -35768,79 +35841,6 @@
       {
         "arrivalMinutes": 1338,
         "departureMinutes": 1338,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0150",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1311,
-        "departureMinutes": 1311,
-        "stationId": "Barra"
-      },
-      {
-        "arrivalMinutes": 1316,
-        "departureMinutes": 1316,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1324,
-        "departureMinutes": 1324,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1326,
-        "departureMinutes": 1326,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1328,
-        "departureMinutes": 1328,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1330,
-        "departureMinutes": 1330,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1332,
-        "departureMinutes": 1332,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1334,
-        "departureMinutes": 1334,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1336,
-        "departureMinutes": 1336,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1338,
-        "departureMinutes": 1338,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1340,
-        "departureMinutes": 1340,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1342,
-        "departureMinutes": 1342,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1344,
-        "departureMinutes": 1344,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -36340,18 +36340,18 @@
         "stationId": "Cotai_East"
       },
       {
-        "arrivalMinutes": 1376,
-        "departureMinutes": 1376,
+        "arrivalMinutes": 1377,
+        "departureMinutes": 1377,
         "stationId": "MUST"
       },
       {
-        "arrivalMinutes": 1385,
-        "departureMinutes": 1385,
+        "arrivalMinutes": 1379,
+        "departureMinutes": 1379,
         "stationId": "Airport"
       },
       {
-        "arrivalMinutes": 1387,
-        "departureMinutes": 1387,
+        "arrivalMinutes": 1381,
+        "departureMinutes": 1381,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -36393,38 +36393,38 @@
         "stationId": "Cotai_West"
       },
       {
-        "arrivalMinutes": 1381,
-        "departureMinutes": 1381,
+        "arrivalMinutes": 1375,
+        "departureMinutes": 1375,
         "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1376,
+        "departureMinutes": 1376,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1379,
+        "departureMinutes": 1379,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1380,
+        "departureMinutes": 1380,
+        "stationId": "Cotai_East"
       },
       {
         "arrivalMinutes": 1383,
         "departureMinutes": 1383,
-        "stationId": "Union_Hospital"
+        "stationId": "MUST"
       },
       {
         "arrivalMinutes": 1385,
         "departureMinutes": 1385,
-        "stationId": "East_Asian_Games"
+        "stationId": "Airport"
       },
       {
         "arrivalMinutes": 1387,
         "departureMinutes": 1387,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1389,
-        "departureMinutes": 1389,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1391,
-        "departureMinutes": 1391,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1393,
-        "departureMinutes": 1393,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -36451,6 +36451,79 @@
         "stationId": "Jockey_Club"
       },
       {
+        "arrivalMinutes": 1375,
+        "departureMinutes": 1375,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1377,
+        "departureMinutes": 1377,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1379,
+        "departureMinutes": 1379,
+        "stationId": "Cotai_West"
+      },
+      {
+        "arrivalMinutes": 1381,
+        "departureMinutes": 1381,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1383,
+        "departureMinutes": 1383,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1385,
+        "departureMinutes": 1385,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1387,
+        "departureMinutes": 1387,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1389,
+        "departureMinutes": 1389,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1391,
+        "departureMinutes": 1391,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1393,
+        "departureMinutes": 1393,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0160",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1372,
+        "departureMinutes": 1372,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1376,
+        "departureMinutes": 1376,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1378,
+        "departureMinutes": 1378,
+        "stationId": "Jockey_Club"
+      },
+      {
         "arrivalMinutes": 1381,
         "departureMinutes": 1381,
         "stationId": "Stadium"
@@ -36498,79 +36571,6 @@
       {
         "arrivalMinutes": 1399,
         "departureMinutes": 1399,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0160",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1372,
-        "departureMinutes": 1372,
-        "stationId": "Barra"
-      },
-      {
-        "arrivalMinutes": 1376,
-        "departureMinutes": 1376,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1384,
-        "departureMinutes": 1384,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1387,
-        "departureMinutes": 1387,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1389,
-        "departureMinutes": 1389,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1391,
-        "departureMinutes": 1391,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1393,
-        "departureMinutes": 1393,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1395,
-        "departureMinutes": 1395,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1397,
-        "departureMinutes": 1397,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1399,
-        "departureMinutes": 1399,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1401,
-        "departureMinutes": 1401,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1403,
-        "departureMinutes": 1403,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1405,
-        "departureMinutes": 1405,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
@@ -37123,6 +37123,79 @@
         "stationId": "Cotai_West"
       },
       {
+        "arrivalMinutes": 1436,
+        "departureMinutes": 1436,
+        "stationId": "Lotus"
+      },
+      {
+        "arrivalMinutes": 1437,
+        "departureMinutes": 1437,
+        "stationId": "Union_Hospital"
+      },
+      {
+        "arrivalMinutes": 1439,
+        "departureMinutes": 1439,
+        "stationId": "East_Asian_Games"
+      },
+      {
+        "arrivalMinutes": 1441,
+        "departureMinutes": 1441,
+        "stationId": "Cotai_East"
+      },
+      {
+        "arrivalMinutes": 1443,
+        "departureMinutes": 1443,
+        "stationId": "MUST"
+      },
+      {
+        "arrivalMinutes": 1446,
+        "departureMinutes": 1446,
+        "stationId": "Airport"
+      },
+      {
+        "arrivalMinutes": 1448,
+        "departureMinutes": 1448,
+        "stationId": "Taipa_Ferry_Terminal"
+      }
+    ],
+    "id": "taipa-forward-sat_sun-0169",
+    "lineId": "taipa",
+    "scheduleType": "sat_sun"
+  },
+  {
+    "direction": "forward",
+    "entries": [
+      {
+        "arrivalMinutes": 1426,
+        "departureMinutes": 1426,
+        "stationId": "Barra"
+      },
+      {
+        "arrivalMinutes": 1431,
+        "departureMinutes": 1431,
+        "stationId": "Ocean"
+      },
+      {
+        "arrivalMinutes": 1433,
+        "departureMinutes": 1433,
+        "stationId": "Jockey_Club"
+      },
+      {
+        "arrivalMinutes": 1435,
+        "departureMinutes": 1435,
+        "stationId": "Stadium"
+      },
+      {
+        "arrivalMinutes": 1437,
+        "departureMinutes": 1437,
+        "stationId": "Pai_Kok"
+      },
+      {
+        "arrivalMinutes": 1439,
+        "departureMinutes": 1439,
+        "stationId": "Cotai_West"
+      },
+      {
         "arrivalMinutes": 1442,
         "departureMinutes": 1442,
         "stationId": "Lotus"
@@ -37158,7 +37231,7 @@
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],
-    "id": "taipa-forward-sat_sun-0169",
+    "id": "taipa-forward-sat_sun-0170",
     "lineId": "taipa",
     "scheduleType": "sat_sun"
   },
@@ -37166,18 +37239,18 @@
     "direction": "forward",
     "entries": [
       {
-        "arrivalMinutes": 1426,
-        "departureMinutes": 1426,
+        "arrivalMinutes": 1432,
+        "departureMinutes": 1432,
         "stationId": "Barra"
       },
       {
-        "arrivalMinutes": 1431,
-        "departureMinutes": 1431,
+        "arrivalMinutes": 1437,
+        "departureMinutes": 1437,
         "stationId": "Ocean"
       },
       {
-        "arrivalMinutes": 1433,
-        "departureMinutes": 1433,
+        "arrivalMinutes": 1439,
+        "departureMinutes": 1439,
         "stationId": "Jockey_Club"
       },
       {
@@ -37228,79 +37301,6 @@
       {
         "arrivalMinutes": 1460,
         "departureMinutes": 1460,
-        "stationId": "Taipa_Ferry_Terminal"
-      }
-    ],
-    "id": "taipa-forward-sat_sun-0170",
-    "lineId": "taipa",
-    "scheduleType": "sat_sun"
-  },
-  {
-    "direction": "forward",
-    "entries": [
-      {
-        "arrivalMinutes": 1432,
-        "departureMinutes": 1432,
-        "stationId": "Barra"
-      },
-      {
-        "arrivalMinutes": 1437,
-        "departureMinutes": 1437,
-        "stationId": "Ocean"
-      },
-      {
-        "arrivalMinutes": 1445,
-        "departureMinutes": 1445,
-        "stationId": "Jockey_Club"
-      },
-      {
-        "arrivalMinutes": 1448,
-        "departureMinutes": 1448,
-        "stationId": "Stadium"
-      },
-      {
-        "arrivalMinutes": 1450,
-        "departureMinutes": 1450,
-        "stationId": "Pai_Kok"
-      },
-      {
-        "arrivalMinutes": 1452,
-        "departureMinutes": 1452,
-        "stationId": "Cotai_West"
-      },
-      {
-        "arrivalMinutes": 1454,
-        "departureMinutes": 1454,
-        "stationId": "Lotus"
-      },
-      {
-        "arrivalMinutes": 1455,
-        "departureMinutes": 1455,
-        "stationId": "Union_Hospital"
-      },
-      {
-        "arrivalMinutes": 1458,
-        "departureMinutes": 1458,
-        "stationId": "East_Asian_Games"
-      },
-      {
-        "arrivalMinutes": 1459,
-        "departureMinutes": 1459,
-        "stationId": "Cotai_East"
-      },
-      {
-        "arrivalMinutes": 1462,
-        "departureMinutes": 1462,
-        "stationId": "MUST"
-      },
-      {
-        "arrivalMinutes": 1464,
-        "departureMinutes": 1464,
-        "stationId": "Airport"
-      },
-      {
-        "arrivalMinutes": 1466,
-        "departureMinutes": 1466,
         "stationId": "Taipa_Ferry_Terminal"
       }
     ],

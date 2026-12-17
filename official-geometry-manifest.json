@@ -8,7 +8,7 @@
   "fileId": 722,
   "zipBytes": 1529398,
   "geometrySha256": "22561b201bca9d997e923e0e7e4511429de3a21c4f1dd85ded7e31c57c68b531",
-  "publishedAt": "2026-12-16T09:42:24.673858+00:00",
+  "publishedAt": "2026-12-17T02:00:24.640632+00:00",
   "qualifiedDirectionCount": 105,
   "retainedDirectionCount": 0,
   "publishedDirectionCount": 105,
@@ -790,7 +790,7 @@
       "routePair": "701XS:0",
       "stopCount": 3,
       "stopSequenceSha256": "899df45fc4a0af84e6d3c4d66bc469c8815dde72a7e876d88a5e9efb940f1651",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 351
     },
     {
@@ -804,7 +804,7 @@
       "routePair": "71S:0",
       "stopCount": 14,
       "stopSequenceSha256": "fe9f8d4ce6031ff0efd2108d4a421e320142cdc65abdb73f2fbc01052e4abd37",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 690
     },
     {
@@ -1005,7 +1005,7 @@
     },
     "appliedOverlayIds": []
   },
-  "liveCatalogueGeneratedAt": "2026-12-16T09:42:06.364Z",
+  "liveCatalogueGeneratedAt": "2026-12-17T02:00:03.186Z",
   "rejectedVariants": [
     {
       "variant": "17T:0",

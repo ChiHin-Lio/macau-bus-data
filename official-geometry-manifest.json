@@ -7,11 +7,11 @@
   "zipSha256": "36306731787ff2fb1d58016bc062c9e3170d447d767008e5722dedbb5595902d",
   "fileId": 722,
   "zipBytes": 1529398,
-  "geometrySha256": "c77fb3316abd4409e05817230b61d74b08333d32bbf5fa21924246f0b4b2a715",
-  "publishedAt": "2026-12-19T14:26:01.022343+00:00",
-  "qualifiedDirectionCount": 109,
+  "geometrySha256": "d8d3e6bf110ced2946405f2078f8a878d1bc7ac39021f62d32a8091793b789aa",
+  "publishedAt": "2026-12-19T14:35:27.664880+00:00",
+  "qualifiedDirectionCount": 110,
   "retainedDirectionCount": 0,
-  "publishedDirectionCount": 109,
+  "publishedDirectionCount": 110,
   "routeCount": 89,
   "qualifiedRoutePairs": [
     "101:0",
@@ -90,6 +90,7 @@
     "5X:0",
     "60:0",
     "61:0",
+    "61:1",
     "65:0",
     "6A:0",
     "6B:0",
@@ -201,6 +202,7 @@
     "5X:0",
     "60:0",
     "61:0",
+    "61:1",
     "65:0",
     "6A:0",
     "6B:0",
@@ -788,6 +790,13 @@
       "coordinateCount": 760
     },
     {
+      "routePair": "61:1",
+      "stopCount": 14,
+      "stopSequenceSha256": "7ec931d8d46d6f82f7e59b573266955de1c3f0a92f06b8b38964a08e6f93919d",
+      "sequenceSource": "official_routeInfo_fallback",
+      "coordinateCount": 629
+    },
+    {
       "routePair": "65:0",
       "stopCount": 29,
       "stopSequenceSha256": "e374bf43313b8a9030a519c1e2821b46130afb8bd885570455a7ecfcefe0f586",
@@ -1027,14 +1036,14 @@
   "retainedVariants": [],
   "serviceStopOverlay": {
     "fileName": "dsat_service_stops_20261219.json",
-    "sha256": "84983bb4c9544f20280c68eee97d432917b45efc88f405429ac769f29af7a14b",
+    "sha256": "636cf41f569957a1e7b40545dca135e8e597c187d44b221c5d2cbb3c4522a51f",
     "schemaVersion": "dsat_service_stop_overlays_v1",
     "applicationStatus": "applied",
     "skipReason": null,
     "source": {
       "evidenceDate": "2026-12-19",
       "providerEvidence": "data/route_geometry_overlays/provider_sequences_20261219.json",
-      "providerEvidenceSha256": "122c99bb3718c164fe790733f8ab42bc9b02cb19a431b51d0dd67c79037afeec",
+      "providerEvidenceSha256": "645dcfd17a0bb4313be71291245baed46d8eabe986a3a2f5f4ce7288bc2cc625",
       "geometrySourceZipSha256": "36306731787ff2fb1d58016bc062c9e3170d447d767008e5722dedbb5595902d",
       "stopCodeAliases": {
         "TEMP_17/1": "L17"
@@ -1047,7 +1056,8 @@
         "7:1": "2953d111c0a04761b9fcc95277d7ba4591a36bddf0b8f770f2cc8589ab9ab42f",
         "101:0": "be3062dafd681fb9565596fdf1a58915c99076274444876fe037a18510775447",
         "102:0": "36d3f204ca1fe6bbd84e90d8751b47db0a07c2b5b4f5856f26e2a01d265c3a50",
-        "2A:0": "4395d6bedbdffa406a421acf5dd16d422de9523207bb2c84b3369e2e694f4f21"
+        "2A:0": "4395d6bedbdffa406a421acf5dd16d422de9523207bb2c84b3369e2e694f4f21",
+        "61:1": "a82b485cfe54fa492dc1bd24da8cb678b4f7444c8b25d70cfa75b4995af94f9f"
       }
     },
     "appliedOverlayIds": [
@@ -1055,7 +1065,8 @@
       "insert-N1A0-pole1097-M278",
       "preserve-51B0-seq146-pole1114",
       "remove-26A1-seq29-pole630",
-      "remove-51B0-seq94-pole1114"
+      "remove-51B0-seq94-pole1114",
+      "remove-61-barra-unserved-pole41-seq52"
     ]
   },
   "liveCatalogueGeneratedAt": "2026-12-19T00:58:47.295Z",
@@ -1063,15 +1074,6 @@
     {
       "variant": "2AS:0",
       "reason": "reviewed_raw_station_sequence_changed"
-    },
-    {
-      "variant": "61:1",
-      "reason": "live_station_sequence_mismatch",
-      "geometryStopCount": 15,
-      "liveStopCount": 14,
-      "mismatchIndex": 2,
-      "geometryStopCode": "TEMP_17",
-      "liveStopCode": "L17"
     },
     {
       "variant": "H2:0",

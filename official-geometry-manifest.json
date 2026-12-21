@@ -7,10 +7,10 @@
   "zipSha256": "36306731787ff2fb1d58016bc062c9e3170d447d767008e5722dedbb5595902d",
   "fileId": 722,
   "zipBytes": 1529398,
-  "geometrySha256": "0cec18502af9ba22ee2628024cca2c12e482ffd33a3086780ab6dd2ba7f10622",
-  "publishedAt": "2026-12-20T00:19:17.096476+00:00",
-  "qualifiedDirectionCount": 110,
-  "retainedDirectionCount": 0,
+  "geometrySha256": "3d0aafdaa8e1b8da3e4d40a0a1d726e95b906e5a8d3bcfdb2e1b56497877a9d5",
+  "publishedAt": "2026-12-21T00:53:21.508205+00:00",
+  "qualifiedDirectionCount": 109,
+  "retainedDirectionCount": 1,
   "publishedDirectionCount": 110,
   "routeCount": 89,
   "qualifiedRoutePairs": [
@@ -29,7 +29,6 @@
     "17:0",
     "17S:0",
     "17S:1",
-    "17T:0",
     "18:0",
     "18:1",
     "18A:0",
@@ -358,13 +357,6 @@
       "coordinateCount": 489
     },
     {
-      "routePair": "17T:0",
-      "stopCount": 4,
-      "stopSequenceSha256": "bd64757a01e1c1543ec401294008733b6527774aa436ac17c072e78988a89696",
-      "sequenceSource": "fresh_collector_catalogue",
-      "coordinateCount": 521
-    },
-    {
       "routePair": "18:0",
       "stopCount": 23,
       "stopSequenceSha256": "cd3f304cf18e67e8f4744dfc18b4e05ab3900ec2df32237c36baac3b2215e680",
@@ -595,7 +587,7 @@
       "routePair": "30X:0",
       "stopCount": 19,
       "stopSequenceSha256": "0dd67a490fde17c245f973c9d2ce2dd3018694565fd439bf052c84289155c653",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 1054
     },
     {
@@ -997,7 +989,7 @@
       "routePair": "N1A:0",
       "stopCount": 25,
       "stopSequenceSha256": "8332f85ec8ee7691fa0bfeeb9ee6f5d86f16d2ac0ce08df91e30ac32aefa11d0",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 844,
       "stopSequenceReview": {
         "lineSha256": "8287ba0aa2271aba275d9e86de566bc1d6034c89c5b087131ee8e5b34e2bac03",
@@ -1048,7 +1040,16 @@
       "coordinateCount": 2024
     }
   ],
-  "retainedVariants": [],
+  "retainedVariants": [
+    {
+      "routePair": "17T:0",
+      "reason": "same_zip_geometry_identical_current_routeinfo_unavailable",
+      "qualificationFailureReason": "official_routeInfo_empty",
+      "lastQualifiedAt": "2026-12-20T00:19:00.214Z",
+      "sourceGeometrySha256": "0cec18502af9ba22ee2628024cca2c12e482ffd33a3086780ab6dd2ba7f10622",
+      "lastQualifiedSequenceSource": "fresh_collector_catalogue"
+    }
+  ],
   "serviceStopOverlay": {
     "fileName": "dsat_service_stops_20261219.json",
     "sha256": "636cf41f569957a1e7b40545dca135e8e597c187d44b221c5d2cbb3c4522a51f",
@@ -1084,8 +1085,12 @@
       "remove-61-barra-unserved-pole41-seq52"
     ]
   },
-  "liveCatalogueGeneratedAt": "2026-12-20T00:19:00.214Z",
+  "liveCatalogueGeneratedAt": "2026-12-21T00:52:58.047Z",
   "rejectedVariants": [
+    {
+      "variant": "17T:0",
+      "reason": "official_routeInfo_empty"
+    },
     {
       "variant": "2AS:0",
       "reason": "reviewed_raw_station_sequence_changed"

@@ -1,0 +1,176 @@
+{
+  "entries": [
+    {
+      "endPolicy": "inclusive final calendar day",
+      "routeHeading": {
+        "22": "柯維納馬路",
+        "28A": "柯維納馬路",
+        "33": "柯維納馬路",
+        "35": "澳門協和醫院",
+        "50B": "駕考中心",
+        "MT1": "澳門機場"
+      },
+      "rowSha256": "d53e87a7af783903dcde5cb6a46aaacd308eef3893791c6ad5132726033f1cc1",
+      "rule": {
+        "directions": {
+          "22": 0,
+          "28A": 0,
+          "33": 0,
+          "35": 0,
+          "50B": 0,
+          "MT1": 0
+        },
+        "from": 1796781600000,
+        "point": [
+          113.5561676,
+          22.1612577
+        ],
+        "replacement": "T402",
+        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=57AC3CE71EB3CDA2013C6A69301D5D22",
+        "stop": "T304",
+        "until": 1797955200000
+      },
+      "startPolicy": "exact",
+      "timeText": "12月9日上午10時至22日"
+    },
+    {
+      "endPolicy": "exact",
+      "routeHeading": {
+        "22": "柯維納馬路",
+        "28A": "柯維納馬路",
+        "33": "柯維納馬路",
+        "35": "澳門協和醫院",
+        "50B": "駕考中心",
+        "MT1": "澳門機場"
+      },
+      "rowSha256": "b238a88f2823b66fca6776b873dd87d6343dcc85dff354e05dcfb8a349a4ad1a",
+      "rule": {
+        "directions": {
+          "22": 0,
+          "28A": 0,
+          "33": 0,
+          "35": 0,
+          "50B": 0,
+          "MT1": 0
+        },
+        "from": 1797955200000,
+        "point": [
+          113.5561676,
+          22.1612577
+        ],
+        "replacement": "T402",
+        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
+        "stop": "T304",
+        "until": 1798153200000
+      },
+      "startPolicy": "first-service conservative calendar boundary",
+      "timeText": "12月23日首班車起至12月25日上午7時"
+    },
+    {
+      "endPolicy": "exact",
+      "routeHeading": {
+        "102": "橫琴澳方口岸",
+        "21A": "九澳油庫",
+        "25": "路環市區",
+        "25B": "橫琴澳方口岸",
+        "26A": "黑沙海灘",
+        "50": "路環市區",
+        "72": "澳門大學",
+        "H3": "蝴蝶谷大馬路",
+        "N2": "氹仔客運碼頭",
+        "N3": "路環市區"
+      },
+      "rowSha256": "179d1af038bcf88fb7b2607d6a368989c29fc976f46c4956a55d16cc05f629a2",
+      "rule": {
+        "directions": {
+          "102": 0,
+          "21A": 0,
+          "25": 0,
+          "25B": 0,
+          "26A": 0,
+          "50": 0,
+          "72": 0,
+          "H3": 0,
+          "N2": 0,
+          "N3": 0
+        },
+        "from": 1798336800000,
+        "point": [
+          113.5567024,
+          22.1606848
+        ],
+        "replacement": "T304",
+        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
+        "stop": "T402",
+        "until": 1798498800000
+      },
+      "startPolicy": "exact",
+      "timeText": "12月27日上午10時起至12月29日上午7時"
+    }
+  ],
+  "rules": [
+    {
+      "directions": {
+        "22": 0,
+        "28A": 0,
+        "33": 0,
+        "35": 0,
+        "50B": 0,
+        "MT1": 0
+      },
+      "from": 1796781600000,
+      "point": [
+        113.5561676,
+        22.1612577
+      ],
+      "replacement": "T402",
+      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=57AC3CE71EB3CDA2013C6A69301D5D22",
+      "stop": "T304",
+      "until": 1797955200000
+    },
+    {
+      "directions": {
+        "22": 0,
+        "28A": 0,
+        "33": 0,
+        "35": 0,
+        "50B": 0,
+        "MT1": 0
+      },
+      "from": 1797955200000,
+      "point": [
+        113.5561676,
+        22.1612577
+      ],
+      "replacement": "T402",
+      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
+      "stop": "T304",
+      "until": 1798153200000
+    },
+    {
+      "directions": {
+        "102": 0,
+        "21A": 0,
+        "25": 0,
+        "25B": 0,
+        "26A": 0,
+        "50": 0,
+        "72": 0,
+        "H3": 0,
+        "N2": 0,
+        "N3": 0
+      },
+      "from": 1798336800000,
+      "point": [
+        113.5567024,
+        22.1606848
+      ],
+      "replacement": "T304",
+      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
+      "stop": "T402",
+      "until": 1798498800000
+    }
+  ],
+  "rulesSha256": "a105ca86b1897d0905ce398b81d0a68e85323ec7abc8fed5e97abeccdf72a4cb",
+  "schemaVersion": "parkgo_bus_detour_registry_v1"
+}

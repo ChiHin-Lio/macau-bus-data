@@ -1,39 +1,6 @@
 {
   "entries": [
     {
-      "endPolicy": "inclusive final calendar day",
-      "routeHeading": {
-        "22": "柯維納馬路",
-        "28A": "柯維納馬路",
-        "33": "柯維納馬路",
-        "35": "澳門協和醫院",
-        "50B": "駕考中心",
-        "MT1": "澳門機場"
-      },
-      "rowSha256": "d53e87a7af783903dcde5cb6a46aaacd308eef3893791c6ad5132726033f1cc1",
-      "rule": {
-        "directions": {
-          "22": 0,
-          "28A": 0,
-          "33": 0,
-          "35": 0,
-          "50B": 0,
-          "MT1": 0
-        },
-        "from": 1796781600000,
-        "point": [
-          113.5561676,
-          22.1612577
-        ],
-        "replacement": "T402",
-        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=57AC3CE71EB3CDA2013C6A69301D5D22",
-        "stop": "T304",
-        "until": 1797955200000
-      },
-      "startPolicy": "exact",
-      "timeText": "12月9日上午10時至22日"
-    },
-    {
       "endPolicy": "exact",
       "routeHeading": {
         "22": "柯維納馬路",

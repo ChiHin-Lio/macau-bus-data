@@ -118,25 +118,6 @@
         "50B": 0,
         "MT1": 0
       },
-      "from": 1796781600000,
-      "point": [
-        113.5561676,
-        22.1612577
-      ],
-      "replacement": "T402",
-      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=57AC3CE71EB3CDA2013C6A69301D5D22",
-      "stop": "T304",
-      "until": 1797955200000
-    },
-    {
-      "directions": {
-        "22": 0,
-        "28A": 0,
-        "33": 0,
-        "35": 0,
-        "50B": 0,
-        "MT1": 0
-      },
       "from": 1797955200000,
       "point": [
         113.5561676,
@@ -171,6 +152,6 @@
       "until": 1798498800000
     }
   ],
-  "rulesSha256": "a105ca86b1897d0905ce398b81d0a68e85323ec7abc8fed5e97abeccdf72a4cb",
+  "rulesSha256": "9c96d14fd7258aed80229a3d827b22d48eeea793ea7aa61d0b32e969fef0741c",
   "schemaVersion": "parkgo_bus_detour_registry_v1"
 }

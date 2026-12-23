@@ -8,7 +8,7 @@
   "fileId": 722,
   "zipBytes": 1529398,
   "geometrySha256": "3d0aafdaa8e1b8da3e4d40a0a1d726e95b906e5a8d3bcfdb2e1b56497877a9d5",
-  "publishedAt": "2026-12-22T02:58:29.473778+00:00",
+  "publishedAt": "2026-12-23T01:54:40.007127+00:00",
   "qualifiedDirectionCount": 109,
   "retainedDirectionCount": 1,
   "publishedDirectionCount": 110,
@@ -587,7 +587,7 @@
       "routePair": "30X:0",
       "stopCount": 19,
       "stopSequenceSha256": "0dd67a490fde17c245f973c9d2ce2dd3018694565fd439bf052c84289155c653",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 1054
     },
     {
@@ -1008,7 +1008,7 @@
       "routePair": "N2:0",
       "stopCount": 29,
       "stopSequenceSha256": "4b2323a0a547581dcd148eb727ea9ba6016d16cf8895593f2d8e78a923dc669a",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 1430
     },
     {
@@ -1022,21 +1022,21 @@
       "routePair": "N3:0",
       "stopCount": 50,
       "stopSequenceSha256": "e0edb99c8a0d3f6a0afc50bd0092031fee95ca5a9c88167bc5699bf95af63350",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 1838
     },
     {
       "routePair": "N5:0",
       "stopCount": 39,
       "stopSequenceSha256": "1dd9ef2bfa2a5b131769840329c3ba6213c19aae17a07400778480f23e531d62",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 2129
     },
     {
       "routePair": "N6:0",
       "stopCount": 36,
       "stopSequenceSha256": "df0447177cb207b23024d3676cd65605fc5e392f15225336893273cfc7894f13",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 2024
     }
   ],
@@ -1085,7 +1085,7 @@
       "remove-61-barra-unserved-pole41-seq52"
     ]
   },
-  "liveCatalogueGeneratedAt": "2026-12-22T02:57:57.940Z",
+  "liveCatalogueGeneratedAt": "2026-12-23T01:54:18.152Z",
   "rejectedVariants": [
     {
       "variant": "17T:0",

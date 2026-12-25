@@ -3,39 +3,6 @@
     {
       "endPolicy": "exact",
       "routeHeading": {
-        "22": "柯維納馬路",
-        "28A": "柯維納馬路",
-        "33": "柯維納馬路",
-        "35": "澳門協和醫院",
-        "50B": "駕考中心",
-        "MT1": "澳門機場"
-      },
-      "rowSha256": "b238a88f2823b66fca6776b873dd87d6343dcc85dff354e05dcfb8a349a4ad1a",
-      "rule": {
-        "directions": {
-          "22": 0,
-          "28A": 0,
-          "33": 0,
-          "35": 0,
-          "50B": 0,
-          "MT1": 0
-        },
-        "from": 1797955200000,
-        "point": [
-          113.5561676,
-          22.1612577
-        ],
-        "replacement": "T402",
-        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
-        "stop": "T304",
-        "until": 1798153200000
-      },
-      "startPolicy": "first-service conservative calendar boundary",
-      "timeText": "12月23日首班車起至12月25日上午7時"
-    },
-    {
-      "endPolicy": "exact",
-      "routeHeading": {
         "102": "橫琴澳方口岸",
         "21A": "九澳油庫",
         "25": "路環市區",
@@ -73,28 +40,57 @@
       },
       "startPolicy": "exact",
       "timeText": "12月27日上午10時起至12月29日上午7時"
+    },
+    {
+      "endPolicy": "exact",
+      "operatorEvidence": "https://www.transmac.com.mo/route-change/tr-20261224-01/",
+      "routeHeading": {
+        "32": "筷子基"
+      },
+      "rowSha256": "4248f83153c466607a75640af4598fcfb6d17fde860b59764a05359c87020798",
+      "rule": {
+        "directions": {
+          "32": 0
+        },
+        "from": 1798423200000,
+        "point": [
+          113.5431507,
+          22.2062004
+        ],
+        "replacement": "M94",
+        "source": "https://www.dsat.gov.mo/DSAT/bus_croad_detail.aspx?a_id=0A244E721AAE74F299435984E7437825",
+        "stop": "M108/1",
+        "until": 1798707600000
+      },
+      "startPolicy": "exact",
+      "timeText": "12月28日上午10時至31日下午5時"
+    },
+    {
+      "endPolicy": "exact",
+      "operatorEvidence": "https://www.transmac.com.mo/route-change/tr-20261224-01/",
+      "routeHeading": {
+        "1A": "新口岸/科英布拉街"
+      },
+      "rowSha256": "d3295c742b0fddacf81f36114e36cc36c38292625c42b2dff69a2156351c81a1",
+      "rule": {
+        "directions": {
+          "1A": 0
+        },
+        "from": 1798423200000,
+        "point": [
+          113.540418,
+          22.2067064
+        ],
+        "replacement": "M102",
+        "source": "https://www.dsat.gov.mo/DSAT/bus_croad_detail.aspx?a_id=0A244E721AAE74F299435984E7437825",
+        "stop": "M108/1",
+        "until": 1798707600000
+      },
+      "startPolicy": "exact",
+      "timeText": "12月28日上午10時至31日下午5時"
     }
   ],
   "rules": [
-    {
-      "directions": {
-        "22": 0,
-        "28A": 0,
-        "33": 0,
-        "35": 0,
-        "50B": 0,
-        "MT1": 0
-      },
-      "from": 1797955200000,
-      "point": [
-        113.5561676,
-        22.1612577
-      ],
-      "replacement": "T402",
-      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
-      "stop": "T304",
-      "until": 1798153200000
-    },
     {
       "directions": {
         "102": 0,
@@ -117,8 +113,36 @@
       "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
       "stop": "T402",
       "until": 1798498800000
+    },
+    {
+      "directions": {
+        "32": 0
+      },
+      "from": 1798423200000,
+      "point": [
+        113.5431507,
+        22.2062004
+      ],
+      "replacement": "M94",
+      "source": "https://www.dsat.gov.mo/DSAT/bus_croad_detail.aspx?a_id=0A244E721AAE74F299435984E7437825",
+      "stop": "M108/1",
+      "until": 1798707600000
+    },
+    {
+      "directions": {
+        "1A": 0
+      },
+      "from": 1798423200000,
+      "point": [
+        113.540418,
+        22.2067064
+      ],
+      "replacement": "M102",
+      "source": "https://www.dsat.gov.mo/DSAT/bus_croad_detail.aspx?a_id=0A244E721AAE74F299435984E7437825",
+      "stop": "M108/1",
+      "until": 1798707600000
     }
   ],
-  "rulesSha256": "9c96d14fd7258aed80229a3d827b22d48eeea793ea7aa61d0b32e969fef0741c",
+  "rulesSha256": "953180c7e8a8b12fd13717b38d60f13313fed5dd6cf323c4b7f861d97f6cd62f",
   "schemaVersion": "parkgo_bus_detour_registry_v1"
 }

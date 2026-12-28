@@ -2,47 +2,6 @@
   "entries": [
     {
       "endPolicy": "exact",
-      "routeHeading": {
-        "102": "橫琴澳方口岸",
-        "21A": "九澳油庫",
-        "25": "路環市區",
-        "25B": "橫琴澳方口岸",
-        "26A": "黑沙海灘",
-        "50": "路環市區",
-        "72": "澳門大學",
-        "H3": "蝴蝶谷大馬路",
-        "N2": "氹仔客運碼頭",
-        "N3": "路環市區"
-      },
-      "rowSha256": "179d1af038bcf88fb7b2607d6a368989c29fc976f46c4956a55d16cc05f629a2",
-      "rule": {
-        "directions": {
-          "102": 0,
-          "21A": 0,
-          "25": 0,
-          "25B": 0,
-          "26A": 0,
-          "50": 0,
-          "72": 0,
-          "H3": 0,
-          "N2": 0,
-          "N3": 0
-        },
-        "from": 1798336800000,
-        "point": [
-          113.5567024,
-          22.1606848
-        ],
-        "replacement": "T304",
-        "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
-        "stop": "T402",
-        "until": 1798498800000
-      },
-      "startPolicy": "exact",
-      "timeText": "12月27日上午10時起至12月29日上午7時"
-    },
-    {
-      "endPolicy": "exact",
       "operatorEvidence": "https://www.transmac.com.mo/route-change/tr-20261224-01/",
       "routeHeading": {
         "32": "筷子基"
@@ -93,29 +52,6 @@
   "rules": [
     {
       "directions": {
-        "102": 0,
-        "21A": 0,
-        "25": 0,
-        "25B": 0,
-        "26A": 0,
-        "50": 0,
-        "72": 0,
-        "H3": 0,
-        "N2": 0,
-        "N3": 0
-      },
-      "from": 1798336800000,
-      "point": [
-        113.5567024,
-        22.1606848
-      ],
-      "replacement": "T304",
-      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=7784C88CE6CBE7E14A3A8E69613A1660",
-      "stop": "T402",
-      "until": 1798498800000
-    },
-    {
-      "directions": {
         "32": 0
       },
       "from": 1798423200000,
@@ -143,6 +79,6 @@
       "until": 1798707600000
     }
   ],
-  "rulesSha256": "953180c7e8a8b12fd13717b38d60f13313fed5dd6cf323c4b7f861d97f6cd62f",
+  "rulesSha256": "ae7a47dda28df4784f343d6e719428f2376798b4314b646c5861bee7030fd5e6",
   "schemaVersion": "parkgo_bus_detour_registry_v1"
 }

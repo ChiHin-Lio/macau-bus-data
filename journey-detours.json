@@ -80,5 +80,22 @@
     }
   ],
   "rulesSha256": "ae7a47dda28df4784f343d6e719428f2376798b4314b646c5861bee7030fd5e6",
-  "schemaVersion": "parkgo_bus_detour_registry_v1"
+  "schemaVersion": "parkgo_bus_detour_registry_v1",
+  "serviceDayClosures": [
+    {
+      "directions": {
+        "3": 1,
+        "3X": 0
+      },
+      "replacementDescription": "羅保博士街與殷皇子大馬路交界臨時站",
+      "serviceDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "source": "https://www.dsat.gov.mo/BUS/site/bus_news_detail.aspx?a_id=F98B4F67D027764BE1209E3A51AC7F19",
+      "stop": "M134"
+    }
+  ],
+  "serviceDayClosuresSha256": "6744773c6ed034771e5e1c2a4c0fec2495578de5704459fbc956ef6b629c99b2"
 }

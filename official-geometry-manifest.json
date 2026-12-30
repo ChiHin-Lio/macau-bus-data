@@ -8,7 +8,7 @@
   "fileId": 722,
   "zipBytes": 1529398,
   "geometrySha256": "0cec18502af9ba22ee2628024cca2c12e482ffd33a3086780ab6dd2ba7f10622",
-  "publishedAt": "2026-12-30T02:22:17.330901+00:00",
+  "publishedAt": "2026-12-30T10:50:58.613786+00:00",
   "qualifiedDirectionCount": 109,
   "retainedDirectionCount": 1,
   "publishedDirectionCount": 110,
@@ -989,7 +989,7 @@
       "routePair": "N1A:0",
       "stopCount": 25,
       "stopSequenceSha256": "8332f85ec8ee7691fa0bfeeb9ee6f5d86f16d2ac0ce08df91e30ac32aefa11d0",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 844,
       "stopSequenceReview": {
         "lineSha256": "8287ba0aa2271aba275d9e86de566bc1d6034c89c5b087131ee8e5b34e2bac03",
@@ -1015,7 +1015,7 @@
       "routePair": "N2:1",
       "stopCount": 27,
       "stopSequenceSha256": "1f1c65ee6a9c2212fe0191a796b3b045b2b2678ca284df54efa5635855ce1308",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 1204
     },
     {
@@ -1036,7 +1036,7 @@
       "routePair": "N6:0",
       "stopCount": 36,
       "stopSequenceSha256": "df0447177cb207b23024d3676cd65605fc5e392f15225336893273cfc7894f13",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 2024
     }
   ],
@@ -1085,7 +1085,7 @@
       "remove-61-barra-unserved-pole41-seq52"
     ]
   },
-  "liveCatalogueGeneratedAt": "2026-12-30T02:21:55.222Z",
+  "liveCatalogueGeneratedAt": "2026-12-30T10:50:36.878Z",
   "rejectedVariants": [
     {
       "variant": "17T:0",
@@ -1146,11 +1146,11 @@
     "activeRoutes": [],
     "warnings": [
       {
-        "title": "除夕夜增公交服務及散場專線　助疏導晚會人流",
-        "reason": "unsupported_seasonal_notice_format"
+        "title": "便利節日出行 元旦假期巴士增開時節性路線及特別班次",
+        "reason": "Unsupported seasonal timetable row"
       },
       {
-        "title": "大賽車至元旦假期指定日試行3及3X改停靠羅保博士街臨時站 疏導中區人車流",
+        "title": "除夕夜增公交服務及散場專線　助疏導晚會人流",
         "reason": "unsupported_seasonal_notice_format"
       }
     ],

@@ -4,11 +4,11 @@
   "geometryProducerVersion": "official_zip_service_stop_overlay_live_sequence_v6",
   "qualificationVersion": "official_zip_service_stop_overlay_live_sequence_v6",
   "sourceUrl": "https://data.gov.mo/Detail?id=e7b2e84d-3333-42f0-b676-64ce95306f0d",
-  "zipSha256": "3ab2aa88f15a1443fd6608b9352fa226f72b4b873ab512f3cd3684c896249fc6",
+  "zipSha256": "92f9f3cf51817234f5e1afec3cb5f3731039262cbe6564a3cddb0e55f0b31423",
   "fileId": 722,
   "zipBytes": 1315721,
   "geometrySha256": "5d26e7c33fc4fce3e68aede3b74f1c96e206654b397a48a6e655c3a22a1361d7",
-  "publishedAt": "2027-01-01T11:11:46.545189+00:00",
+  "publishedAt": "2027-01-02T02:23:19.026074+00:00",
   "qualifiedDirectionCount": 112,
   "retainedDirectionCount": 0,
   "publishedDirectionCount": 112,
@@ -381,7 +381,7 @@
       "routePair": "17T:0",
       "stopCount": 4,
       "stopSequenceSha256": "bd64757a01e1c1543ec401294008733b6527774aa436ac17c072e78988a89696",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 521
     },
     {
@@ -731,14 +731,14 @@
       "routePair": "3BX:0",
       "stopCount": 2,
       "stopSequenceSha256": "62c29b5f4d91b042ee7d4bdf09ab7860d2966b51db4d8f4e68e12fb45057f32d",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 244
     },
     {
       "routePair": "3BX:1",
       "stopCount": 2,
       "stopSequenceSha256": "921257057a2256e931bc9f515bc5569edb969839b7cef4dfd50425c39f2e2ee6",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 344
     },
     {
@@ -940,7 +940,7 @@
       "routePair": "701XS:0",
       "stopCount": 3,
       "stopSequenceSha256": "899df45fc4a0af84e6d3c4d66bc469c8815dde72a7e876d88a5e9efb940f1651",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 351
     },
     {
@@ -961,7 +961,7 @@
       "routePair": "71S:1",
       "stopCount": 20,
       "stopSequenceSha256": "c715b509b6553e105f20d29f596f2551cf8f722d3ad8b6e4b45d210f69fcc086",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 673
     },
     {
@@ -1115,7 +1115,7 @@
       "routePair": "N1A:0",
       "stopCount": 25,
       "stopSequenceSha256": "8332f85ec8ee7691fa0bfeeb9ee6f5d86f16d2ac0ce08df91e30ac32aefa11d0",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 844,
       "stopSequenceReview": {
         "lineSha256": "8287ba0aa2271aba275d9e86de566bc1d6034c89c5b087131ee8e5b34e2bac03",
@@ -1164,21 +1164,21 @@
       "routePair": "N3:0",
       "stopCount": 50,
       "stopSequenceSha256": "e0edb99c8a0d3f6a0afc50bd0092031fee95ca5a9c88167bc5699bf95af63350",
-      "sequenceSource": "official_routeInfo_fallback",
+      "sequenceSource": "fresh_collector_catalogue",
       "coordinateCount": 1838
     },
     {
       "routePair": "N5:0",
       "stopCount": 39,
       "stopSequenceSha256": "1dd9ef2bfa2a5b131769840329c3ba6213c19aae17a07400778480f23e531d62",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 2129
     },
     {
       "routePair": "N6:0",
       "stopCount": 36,
       "stopSequenceSha256": "df0447177cb207b23024d3676cd65605fc5e392f15225336893273cfc7894f13",
-      "sequenceSource": "fresh_collector_catalogue",
+      "sequenceSource": "official_routeInfo_fallback",
       "coordinateCount": 2026
     }
   ],
@@ -1199,7 +1199,7 @@
     },
     "appliedOverlayIds": []
   },
-  "liveCatalogueGeneratedAt": "2027-01-01T11:11:18.870Z",
+  "liveCatalogueGeneratedAt": "2027-01-02T02:22:57.057Z",
   "rejectedVariants": [
     {
       "variant": "101XS:0",
